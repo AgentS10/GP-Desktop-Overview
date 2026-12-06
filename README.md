@@ -9,12 +9,11 @@ This repository is a showcase. It holds screenshots and a description of the
 software. The source code is in a private repository because the system runs in
 working clinics. I can give reviewers read access on request.
 
-All patient data in the screenshots is fictional. The patient "Demo Sample
-Patient" was entered for these screenshots, and the other names come from a
-generated test data set.
+All patient data in the screenshots is fictional: "Demo Medical Centre" and its
+patients are made up for these pictures.
 
-Current version: 1.6.3 (November 2026). MYHEALTH CLINIC runs its own 1.3
-branch with the older layout.
+Current version: 1.6.12 (December 2026). MYHEALTH CLINIC runs its own 1.3
+branch (1.3.16) with the older layout.
 
 ## Who uses it and how
 
@@ -23,7 +22,8 @@ The receptionist registers patients and gives them a token. The doctor sees the
 patient, writes the note, prescribes and records any tests. The dispensary
 issues the medicines from stock, and the bill is made from what was prescribed
 and done. A clinic can run it on one PC. A clinic with several PCs makes one of
-them the server, and the others connect to it over the clinic network.
+them the server, and the others connect to it over the clinic network; a change
+made on one computer shows on the others by itself.
 
 It works offline. Patient records stay on the clinic's own computers, which
 matters where the internet is unreliable. The only outside connection is the
@@ -33,29 +33,35 @@ optional SMS gateway for messages to patients.
 
 - Python 3.13, PyQt6 for the user interface
 - SQLAlchemy 2 with SQLite on a single PC, or a bundled PostgreSQL server for
-  several PCs
+  several PCs (encrypted connections, live updates with LISTEN/NOTIFY, and
+  protection against two computers overwriting each other's changes)
 - Three.js inside Qt WebEngine for the 3D foot used in the foot examination
   (bones, muscles and vessels from BodyParts3D, © DBCLS, CC BY 4.0)
 - A diabetic foot ulcer image classifier (EfficientNet-B0, trained in PyTorch,
   run in the app with ONNX Runtime)
 - AES-256-GCM (Python `cryptography`) for password-locked backups
-- HL7 FHIR R4 export of a patient's details and vital signs, with LOINC codes
+- HL7 FHIR R4 export of a patient's record, with LOINC codes for vital signs
 - PyInstaller and Inno Setup for the Windows installer
-- pytest: 768 tests on the single-PC setup and 774 against PostgreSQL
+- pytest: about 830 tests, run on the single-PC setup and again against
+  PostgreSQL
 
-The code base is about 45,000 lines of Python, not counting tests.
+The code base is about 53,000 lines of Python, not counting tests.
 
 ## Main features
 
 **Patients and visits**
 - Patient registration with Sri Lankan NIC checks (date of birth and sex read
-  from the number) and the Personal Health Number with its check digit
-- Appointments, a token queue and a waiting-room display for a second screen
+  from the number), the Personal Health Number with its check digit, a record
+  number and a patient card with a QR code
+- Find anyone from any page with Ctrl+K: a name, phone number, NIC or PHN
+- Appointments with each patient's appointment history, a token queue and a
+  waiting-room display for a second screen
 - Reminders the doctor sets during a visit, such as "bring the FBC report in
   3 days", with a list of who came and who did not
 
 **Clinical records**
-- SOAP notes with vitals, grouped investigations and allergies shown at the top
+- SOAP notes with vitals, grouped investigations, known-condition ticks, note
+  templates, and allergies, medical history and outside medicines at the top
 - Scores worked out from the note: BMI with South Asian cut-offs, eGFR
   (CKD-EPI 2009), NEWS2, and 10-year heart risk (WHO 2019 chart for South-East
   Asia and the ACC/AHA ASCVD score)
@@ -69,12 +75,17 @@ The code base is about 45,000 lines of Python, not counting tests.
 - Foot examination on a 3D foot: 10 g monofilament sites, pulses, ABI and toe
   pressures, deformity, skin and nails, and IWGDF risk grade
 - Ulcers recorded on the foot with Wagner and University of Texas grades,
-  size, tissue painted on the 3D model, and IWGDF/IDSA infection grade
-- Wound care visits with dressings and offloading, a healing chart, and
-  optional photo analysis by the ulcer classifier (decision support only)
+  SINBAD and WIfI, size, tissue painted on the 3D model and measured, and
+  IWGDF/IDSA infection grade with what is infected where
+- Wound care in the clinic when a patient declines hospital, dressing visits
+  that take dressings from stock onto the bill, a healing chart, and optional
+  photo analysis by the ulcer classifier (decision support only)
 
 **Prescribing and dispensary**
-- Prescriptions with allergy checks by drug class and drug interaction warnings
+- Prescriptions with allergy checks by drug class (also for an allergy the
+  patient can't name), drug interaction warnings, and checks against the
+  patient's conditions, age and kidney function
+- How to take each medicine printed in Sinhala or Tamil
 - A dose calculator for syrups and part tablets
 - Dispensary stock with reorder levels and expiry dates
 - Supplier purchases, part payments and payment due dates
@@ -83,9 +94,16 @@ The code base is about 45,000 lines of Python, not counting tests.
 - Bills in LKR built from the visit, payments and part payments
 - Daily and monthly reports, with Excel export
 - Medical certificates worded to SLMC guidance
-- Staff logins with roles, an audit log of who viewed or changed a record,
+- Staff logins where the doctor ticks every page and action each person may
+  use, with ready-made sets (Receptionist, Nurse, Dispenser, Lab assistant,
+  Cashier)
+- A security page for the doctor: sign-ins, wrong passwords, records opened,
+  prints, exports and deletions per login, with what looks unusual first
+- An audit log of who viewed or changed a record and what it said before,
   screen lock, automatic backups and selective restore
 - SMS reminders through local gateways and ready-made WhatsApp messages
+- Look and feel per computer: 25 bundled fonts (with Sinhala and Tamil),
+  sizes, colours, contrast, date format, a narrow menu and a dark mode
 
 ## Screenshots
 
@@ -99,27 +117,35 @@ The code base is about 45,000 lines of Python, not counting tests.
 |---|---|
 | ![Patients](screenshots/03-patients.png) | ![Register patient](screenshots/04-register-patient.png) |
 
+| Find anyone (Ctrl+K) | Appointment history |
+|---|---|
+| ![Find](screenshots/05-visit-choices.png) | ![Appointment history](screenshots/26-appointment-history.png) |
+
 ### A visit
 
-| Choices for the visit | SOAP note |
+| SOAP note | Prescribing checks |
 |---|---|
-| ![Visit choices](screenshots/05-visit-choices.png) | ![SOAP note](screenshots/06-soap-note.png) |
+| ![SOAP note](screenshots/06-soap-note.png) | ![Prescribing checks](screenshots/07-soap-note-results-and-risk.png) |
 
-| Results, eGFR and heart risk | Prescription |
+| New prescription with the dose calculator | Bill made from the visit |
 |---|---|
-| ![Results and risk](screenshots/07-soap-note-results-and-risk.png) | ![Prescription](screenshots/08-prescription.png) |
+| ![Prescription](screenshots/08-prescription.png) | ![Invoice](screenshots/09-invoice.png) |
 
-| Bill made from the visit | Medical records |
+| Medical records | Prescription in Sinhala |
 |---|---|
-| ![Invoice](screenshots/09-invoice.png) | ![Medical records](screenshots/10-medical-records.png) |
+| ![Medical records](screenshots/10-medical-records.png) | ![Prescription in Sinhala](screenshots/31-print-prescription-sinhala.png) |
 
 ### Diabetic foot examination
 
-| Foot examination with an ulcer | Bones and blood vessels |
+| Foot examination with an ulcer | Bones, muscles and blood vessels |
 |---|---|
 | ![Foot examination](screenshots/11-foot-examination.png) | ![Bones and vessels](screenshots/12-foot-bones-and-vessels.png) |
 
-![Ulcer details](screenshots/13-foot-ulcer-details.png)
+| A wound painted on the skin | Wound care and healing |
+|---|---|
+| ![Painted wound](screenshots/27-foot-painted-wound.png) | ![Wound care](screenshots/13-foot-ulcer-details.png) |
+
+![Dressing visit](screenshots/28-dressing-visit.png)
 
 ### Long-term care
 
@@ -141,21 +167,32 @@ The code base is about 45,000 lines of Python, not counting tests.
 |---|---|
 | ![Inventory](screenshots/20-inventory.png) | ![Supplier purchases](screenshots/21-supplier-purchases.png) |
 
-![Monthly report](screenshots/22-reports.png)
+![Reports](screenshots/22-reports.png)
 
-### The MYHEALTH CLINIC build (1.3.7)
+### Staff, security and look
+
+| What each staff login can do | The doctor's security page |
+|---|---|
+| ![Staff permissions](screenshots/23-staff-permissions.png) | ![Security page](screenshots/24-security-page.png) |
+
+| Dark mode | Look and feel per computer |
+|---|---|
+| ![Dark mode](screenshots/25-dark-mode.png) | ![Look and feel](screenshots/30-look-and-feel.png) |
+
+![Patient card with a QR code](screenshots/29-patient-card.png)
+
+### The MYHEALTH CLINIC build (1.3.16)
 
 MYHEALTH CLINIC uses its own branch of GP Desktop. It has the same records,
 prescribing, dispensary and billing as the main version, but keeps the 1.3
-layout with the dark sidebar. New fixes are brought across
-to this branch by hand and tested on their own. The same fictional demo patient
-is shown below.
+layout with the dark sidebar. New fixes are brought across to this branch by
+hand and tested on their own. The same fictional practice is shown below.
 
 | Dashboard | Medical records |
 |---|---|
 | ![MYHEALTH dashboard](screenshots/myhealth/m01-dashboard.png) | ![MYHEALTH medical records](screenshots/myhealth/m02-medical-records.png) |
 
-| SOAP note | Referral letter |
+| SOAP note | Referral |
 |---|---|
 | ![MYHEALTH SOAP note](screenshots/myhealth/m03-soap-note.png) | ![MYHEALTH referral](screenshots/myhealth/m04-referral.png) |
 
@@ -163,7 +200,9 @@ is shown below.
 |---|---|
 | ![MYHEALTH patient history](screenshots/myhealth/m05-patient-history.png) | ![MYHEALTH inventory](screenshots/myhealth/m06-inventory.png) |
 
-![MYHEALTH billing](screenshots/myhealth/m07-billing.png)
+| Billing | Staff permissions |
+|---|---|
+| ![MYHEALTH billing](screenshots/myhealth/m07-billing.png) | ![MYHEALTH staff permissions](screenshots/myhealth/m08-staff-permissions.png) |
 
 ## Standards followed
 
