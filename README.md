@@ -12,8 +12,8 @@ working clinics. I can give reviewers read access on request.
 All patient data in the screenshots is fictional: "Demo Medical Centre" and its
 patients are made up for these pictures.
 
-Current version: 1.6.14 (December 2026). MYHEALTH CLINIC runs its own 1.3
-branch (1.3.18) with the older layout.
+Current version: 1.6.15 (December 2026). MYHEALTH CLINIC runs its own 1.3
+branch (1.3.19) with the older layout.
 
 ## Who uses it and how
 
@@ -58,6 +58,9 @@ The code base is about 53,000 lines of Python, not counting tests.
   waiting-room display for a second screen
 - Reminders the doctor sets during a visit, such as "bring the FBC report in
   3 days", with a list of who came and who did not
+- Medicine monitoring: the blood tests a patient's medicines need (kidney function
+  and potassium, cholesterol, TSH, INR, lithium levels) and when each is due, and
+  every patient with one due.
 - Patient lists: everyone with a condition or on a medicine ("hypertension",
   "metformin, gliclazide"), by age, sex and last visit, with why each is on the
   list; print it, save it for Excel, or give everyone the same reminder.
@@ -197,7 +200,11 @@ The code base is about 53,000 lines of Python, not counting tests.
 
 ![Patient lists](screenshots/33-patient-lists.png)
 
-### The MYHEALTH CLINIC build (1.3.18)
+### Medicine monitoring
+
+![Medicine monitoring](screenshots/34-medicine-monitoring.png)
+
+### The MYHEALTH CLINIC build (1.3.19)
 
 MYHEALTH CLINIC uses its own branch of GP Desktop. It has the same records,
 prescribing, dispensary and billing as the main version, but keeps the 1.3
