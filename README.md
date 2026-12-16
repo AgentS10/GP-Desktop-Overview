@@ -12,8 +12,8 @@ working clinics. I can give reviewers read access on request.
 All patient data in the screenshots is fictional: "Demo Medical Centre" and its
 patients are made up for these pictures.
 
-Current version: 1.6.15 (December 2026). MYHEALTH CLINIC runs its own 1.3
-branch (1.3.19) with the older layout.
+Current version: 1.6.17 (December 2026). MYHEALTH CLINIC runs its own 1.3
+branch (1.3.21) with the older layout.
 
 ## Who uses it and how
 
@@ -42,7 +42,7 @@ optional SMS gateway for messages to patients.
 - AES-256-GCM (Python `cryptography`) for password-locked backups
 - HL7 FHIR R4 export of a patient's record, with LOINC codes for vital signs
 - PyInstaller and Inno Setup for the Windows installer
-- pytest: about 830 tests, run on the single-PC setup and again against
+- pytest: about 940 tests, run on the single-PC setup and again against
   PostgreSQL
 
 The code base is about 53,000 lines of Python, not counting tests.
@@ -77,7 +77,10 @@ The code base is about 53,000 lines of Python, not counting tests.
 - Clinical tools: dengue management by the Sri Lankan 2024 adult guideline,
   WHO growth charts, pregnancy dates, CURB-65, Centor, FeverPAIN, PHQ-9 and GAD-7
 - Diabetes review and recall: when each check was last done and when it is due
-  next, following NICE intervals, and a list of patients who are due
+  next, following NICE intervals, the last HbA1c and blood pressure against
+  NICE targets, and a list of patients who are due
+- Trend charts of blood pressure, HbA1c, fasting sugar, weight and eGFR with
+  their target lines
 - Vaccination records with batch number, site and the next dose due
 
 **Diabetic foot care**
@@ -89,11 +92,16 @@ The code base is about 53,000 lines of Python, not counting tests.
 - Wound care in the clinic when a patient declines hospital, dressing visits
   that take dressings from stock onto the bill, a healing chart, and optional
   photo analysis by the ulcer classifier (decision support only)
+- Wound sites chosen on a front and back body map, in the patient's own left
+  and right
 
 **Prescribing and dispensary**
-- Prescriptions with allergy checks by drug class (also for an allergy the
-  patient can't name), drug interaction warnings, and checks against the
-  patient's conditions, age and kidney function
+- Prescriptions with allergy checks by drug class and Sri Lankan brand names
+  (also for an allergy the patient can't name; anaphylaxis shown first),
+  drug interaction warnings, and checks against the patient's conditions, age,
+  kidney function and recent dengue
+- The usual maximum dose for 46 common medicines (BNF, MHRA), by weight for a
+  child, checked on every prescription and bill
 - How to take each medicine printed in Sinhala or Tamil
 - A dose calculator for syrups and part tablets
 - Dispensary stock with reorder levels and expiry dates
@@ -204,7 +212,23 @@ The code base is about 53,000 lines of Python, not counting tests.
 
 ![Medicine monitoring](screenshots/34-medicine-monitoring.png)
 
-### The MYHEALTH CLINIC build (1.3.19)
+### Safer prescribing
+
+| Dose check | Allergy by group, with anaphylaxis |
+|---|---|
+| ![Dose check](screenshots/38-dose-check.png) | ![Allergy groups](screenshots/37-allergy-groups.png) |
+
+### Trends and the body map
+
+| Trends | Body map |
+|---|---|
+| ![Trends](screenshots/35-trends.png) | ![Body map](screenshots/36-body-map.png) |
+
+### How it fits together
+
+![How GP Desktop fits together](screenshots/39-how-it-fits.svg)
+
+### The MYHEALTH CLINIC build (1.3.21)
 
 MYHEALTH CLINIC uses its own branch of GP Desktop. It has the same records,
 prescribing, dispensary and billing as the main version, but keeps the 1.3

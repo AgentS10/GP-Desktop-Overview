@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#1f2937">
+  <title>How GP Desktop fits together</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#245c9e"/>
+    </marker>
+    <marker id="grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="640" fill="#f4f6f8"/>
+  <text x="30" y="40" font-size="22" font-weight="700" fill="#1b3559">How GP Desktop fits together</text>
+  <text x="30" y="62" fill="#6b7280">One practice, one database. Every computer shows the same records, the same licence and the same stock.</text>
+
+  <!-- server -->
+  <rect x="360" y="95" width="280" height="190" rx="10" fill="#ffffff" stroke="#245c9e" stroke-width="2"/>
+  <text x="380" y="122" font-size="16" font-weight="700" fill="#245c9e">The doctor's computer</text>
+  <text x="380" y="141" fill="#6b7280">Settings &gt; Networking: "Act as Server"</text>
+  <rect x="380" y="152" width="240" height="40" rx="6" fill="#dce9f7"/>
+  <text x="392" y="177">GP Desktop (the doctor's login)</text>
+  <rect x="380" y="200" width="240" height="70" rx="6" fill="#eef2f7" stroke="#c7d2e0"/>
+  <text x="392" y="221" font-weight="600">PostgreSQL 17 (comes with it)</text>
+  <text x="392" y="240" fill="#374151">All records, stock, bills, licence</text>
+  <text x="392" y="258" fill="#374151">Port 55432, encrypted, local network</text>
+
+  <!-- reception -->
+  <rect x="40" y="120" width="230" height="130" rx="10" fill="#ffffff" stroke="#c7d2e0"/>
+  <text x="58" y="146" font-size="15" font-weight="700">Reception computer</text>
+  <text x="58" y="166" fill="#6b7280">"Connect to a server"</text>
+  <text x="58" y="190">GP Desktop, staff logins</text>
+  <text x="58" y="209" fill="#374151">Each login sees only the pages</text>
+  <text x="58" y="227" fill="#374151">the doctor ticked for it</text>
+  <line x1="270" y1="185" x2="358" y2="185" stroke="#245c9e" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <text x="276" y="176" font-size="11" fill="#245c9e">changes show</text>
+  <text x="276" y="203" font-size="11" fill="#245c9e">in a second</text>
+
+  <!-- second monitor -->
+  <rect x="40" y="290" width="230" height="80" rx="10" fill="#ffffff" stroke="#c7d2e0"/>
+  <text x="58" y="316" font-size="15" font-weight="700">Waiting-room screen</text>
+  <text x="58" y="337" fill="#374151">A second monitor on either PC:</text>
+  <text x="58" y="355" fill="#374151">token numbers being called</text>
+
+  <!-- laptop -->
+  <rect x="730" y="120" width="230" height="130" rx="10" fill="#ffffff" stroke="#c7d2e0"/>
+  <text x="748" y="146" font-size="15" font-weight="700">More computers</text>
+  <text x="748" y="166" fill="#6b7280">Nurse, dispensary, a laptop</text>
+  <text x="748" y="190">Same as reception:</text>
+  <text x="748" y="209" fill="#374151">connect by the server's</text>
+  <text x="748" y="227" fill="#374151">computer name</text>
+  <line x1="642" y1="185" x2="728" y2="185" stroke="#245c9e" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+
+  <!-- backups -->
+  <rect x="360" y="330" width="280" height="140" rx="10" fill="#ffffff" stroke="#047857" stroke-width="2"/>
+  <text x="380" y="356" font-size="16" font-weight="700" fill="#047857">Backups</text>
+  <text x="380" y="378" fill="#374151">Made by the doctor's computer only:</text>
+  <text x="380" y="397" fill="#374151">at sign-in and every hour when due</text>
+  <text x="380" y="416" fill="#374151">Locked with the backup password (.enc)</text>
+  <text x="380" y="435" fill="#374151">Newest 30 kept; restore all or by patient</text>
+  <text x="380" y="454" fill="#6b7280">Copy them off the PC: USB drive or D:\</text>
+  <line x1="500" y1="287" x2="500" y2="328" stroke="#047857" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- licence -->
+  <rect x="730" y="290" width="230" height="110" rx="10" fill="#ffffff" stroke="#c7d2e0"/>
+  <text x="748" y="316" font-size="15" font-weight="700">Licence</text>
+  <text x="748" y="337" fill="#374151">One key per practice, typed once</text>
+  <text x="748" y="356" fill="#374151">on any computer - kept in the</text>
+  <text x="748" y="375" fill="#374151">shared database for all of them</text>
+
+  <!-- internet -->
+  <rect x="730" y="430" width="230" height="110" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-dasharray="6,4"/>
+  <text x="748" y="456" font-size="15" font-weight="700">Internet (optional)</text>
+  <text x="748" y="477" fill="#374151">SMS reminders (Notify.lk,</text>
+  <text x="748" y="496" fill="#374151">Dialog, TextIt) and WhatsApp</text>
+  <text x="748" y="515" fill="#374151">links. Records never leave.</text>
+  <line x1="642" y1="250" x2="728" y2="470" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#grey)"/>
+
+  <!-- standalone -->
+  <rect x="40" y="430" width="300" height="110" rx="10" fill="#ffffff" stroke="#c7d2e0"/>
+  <text x="58" y="456" font-size="15" font-weight="700">Or just one computer</text>
+  <text x="58" y="477" fill="#374151">"Standalone" (the default): GP Desktop</text>
+  <text x="58" y="496" fill="#374151">keeps everything in one file on this PC.</text>
+  <text x="58" y="515" fill="#374151">Switching to "Act as Server" later copies it in.</text>
+
+  <text x="30" y="590" font-size="12" fill="#6b7280">Data folder on each PC: %USERPROFILE%\.gp_desktop  -  update the server computer first, then the others.</text>
+  <text x="30" y="610" font-size="12" fill="#6b7280">Wound photos are kept in the database too, so every computer can show them.</text>
+</svg>
