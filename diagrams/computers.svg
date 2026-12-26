@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="528" viewBox="0 0 1000 528" font-family="Noto Sans, Segoe UI, Arial, sans-serif">
+<title>One computer, or several</title>
+<rect width="1000" height="528" fill="#f4f6f8"/>
+<text x="30" y="42" font-size="22" fill="#1b3559" font-weight="700">One computer, or several</text>
+<text x="30" y="64" font-size="13" fill="#6b7280">Settings &gt; Networking. The records are kept in one place only, and the change from one to several takes them along.</text>
+<rect x="30" y="92" width="270" height="125" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="45" y="122" font-size="15" fill="#111827" font-weight="700">One computer</text>
+<text x="45" y="144" font-size="12.5" fill="#374151">&quot;Standalone&quot;, the way it starts</text>
+<circle cx="48.5" cy="158.8" r="2" fill="#245c9e"/>
+<text x="57" y="163" font-size="12.5" fill="#374151">Everything in one file on it</text>
+<circle cx="48.5" cy="177.8" r="2" fill="#245c9e"/>
+<text x="57" y="182" font-size="12.5" fill="#374151">Nothing to set up</text>
+<circle cx="48.5" cy="196.8" r="2" fill="#245c9e"/>
+<text x="57" y="201" font-size="12.5" fill="#374151">No network needed</text>
+<rect x="365" y="92" width="270" height="125" rx="10" fill="#e8f0f9" stroke="#245c9e" stroke-width="2"/>
+<text x="380" y="122" font-size="15" fill="#245c9e" font-weight="700">The server</text>
+<text x="380" y="144" font-size="12.5" fill="#374151">&quot;Act as Server&quot;: the doctor&#x27;s computer</text>
+<circle cx="383.5" cy="158.8" r="2" fill="#245c9e"/>
+<text x="392" y="163" font-size="12.5" fill="#374151">Keeps the records for all</text>
+<circle cx="383.5" cy="177.8" r="2" fill="#245c9e"/>
+<text x="392" y="182" font-size="12.5" fill="#374151">Shows the password the others need</text>
+<circle cx="383.5" cy="196.8" r="2" fill="#245c9e"/>
+<text x="392" y="201" font-size="12.5" fill="#374151">Has to be on while they work</text>
+<rect x="700" y="92" width="270" height="125" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="715" y="122" font-size="15" fill="#111827" font-weight="700">The others</text>
+<text x="715" y="144" font-size="12.5" fill="#374151">&quot;Connect to a server&quot;</text>
+<circle cx="718.5" cy="158.8" r="2" fill="#245c9e"/>
+<text x="727" y="163" font-size="12.5" fill="#374151">Type the server&#x27;s computer name and</text>
+<text x="727" y="180" font-size="12.5" fill="#374151">the password, once</text>
+<circle cx="718.5" cy="194.8" r="2" fill="#245c9e"/>
+<text x="727" y="199" font-size="12.5" fill="#374151">Keep no records themselves</text>
+<polygon points="363.0,160.0 353.9,155.9 353.9,164.1" fill="#245c9e"/>
+<polyline points="302.0,160.0 355.0,160.0" fill="none" stroke="#245c9e" stroke-width="2"/>
+<text x="332" y="150" font-size="11.5" fill="#245c9e" text-anchor="middle">later</text>
+<polygon points="637.0,160.0 646.1,164.1 646.1,155.9" fill="#245c9e"/>
+<polygon points="698.0,160.0 688.9,155.9 688.9,164.1" fill="#245c9e"/>
+<polyline points="690.0,160.0 645.0,160.0" fill="none" stroke="#245c9e" stroke-width="2"/>
+<polygon points="332.0,261.0 336.1,251.9 327.9,251.9" fill="#d9a441"/>
+<polyline points="332.0,168.0 332.0,253.0" fill="none" stroke="#d9a441" stroke-width="2"/>
+<polygon points="742.0,261.0 746.1,251.9 737.9,251.9" fill="#9ca3af"/>
+<polyline points="500.0,219.0 500.0,241.0 742.0,241.0 742.0,253.0" fill="none" stroke="#9ca3af" stroke-width="2"/>
+<rect x="30" y="263" width="455" height="123" rx="10" fill="#fffbeb" stroke="#d9a441" stroke-width="1.5"/>
+<text x="45" y="293" font-size="15" fill="#92400e" font-weight="700">When you change it, it asks about the records</text>
+<circle cx="48.5" cy="310.8" r="2" fill="#d9a441"/>
+<text x="57" y="315" font-size="12.5" fill="#374151">To a server: copy the patients of this computer in</text>
+<circle cx="48.5" cy="329.8" r="2" fill="#d9a441"/>
+<text x="57" y="334" font-size="12.5" fill="#374151">To another&#x27;s server: keep them aside, add them to the server&#x27;s, or</text>
+<text x="57" y="351" font-size="12.5" fill="#374151">remove them</text>
+<circle cx="48.5" cy="365.8" r="2" fill="#d9a441"/>
+<text x="57" y="370" font-size="12.5" fill="#374151">Back to one computer: bring the server&#x27;s records here</text>
+<rect x="515" y="263" width="455" height="123" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="530" y="293" font-size="15" fill="#111827" font-weight="700">Two people, one patient</text>
+<circle cx="533.5" cy="310.8" r="2" fill="#245c9e"/>
+<text x="542" y="315" font-size="12.5" fill="#374151">What one saves, the others see in a second</text>
+<circle cx="533.5" cy="329.8" r="2" fill="#245c9e"/>
+<text x="542" y="334" font-size="12.5" fill="#374151">Two change the same note: the second is told, nothing is overwritten</text>
+<circle cx="533.5" cy="348.8" r="2" fill="#245c9e"/>
+<text x="542" y="353" font-size="12.5" fill="#374151">Two give the same medicine: both are counted</text>
+<rect x="30" y="414" width="940" height="86" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="45" y="444" font-size="15" fill="#111827" font-weight="700">On the network</text>
+<text x="45" y="466" font-size="12.5" fill="#374151">Encrypted, and only for computers on the clinic&#x27;s own network. The server doesn&#x27;t answer? The others say so, and try again. Update the server first. The</text>
+<text x="45" y="483" font-size="12.5" fill="#374151">licence key is typed once, for all of them.</text>
+</svg>

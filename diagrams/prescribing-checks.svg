@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="683" viewBox="0 0 1000 683" font-family="Noto Sans, Segoe UI, Arial, sans-serif">
+<title>What is checked when you prescribe</title>
+<rect width="1000" height="683" fill="#f4f6f8"/>
+<text x="30" y="42" font-size="22" fill="#1b3559" font-weight="700">What is checked when you prescribe</text>
+<text x="30" y="64" font-size="13" fill="#6b7280">Checked while you type and again when you save: a new prescription, a change, a template, and medicines added straight to a bill.</text>
+<rect x="30" y="262" width="180" height="106" rx="10" fill="#e8f0f9" stroke="#245c9e" stroke-width="2"/>
+<text x="45" y="292" font-size="15" fill="#245c9e" font-weight="700">A medicine</text>
+<text x="45" y="314" font-size="12.5" fill="#374151">Its name, its generic</text>
+<text x="45" y="331" font-size="12.5" fill="#374151">name and its brand</text>
+<text x="45" y="348" font-size="12.5" fill="#374151">names are looked up</text>
+<rect x="262" y="92" width="370" height="84" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="277" y="121" font-size="14" fill="#111827" font-weight="700">Allergies</text>
+<text x="277" y="143" font-size="12.5" fill="#374151">Its whole group: a penicillin allergy also stops Augmentin</text>
+<text x="277" y="160" font-size="12.5" fill="#374151">and warns for cephalosporins. Anaphylaxis comes first.</text>
+<polygon points="260.0,134.0 250.9,129.9 250.9,138.1" fill="#245c9e"/>
+<polyline points="212.0,315.0 236.0,315.0 236.0,134.0 252.0,134.0" fill="none" stroke="#245c9e" stroke-width="2"/>
+<line x1="634" y1="134" x2="660" y2="134" stroke="#9ca3af" stroke-width="2"/>
+<rect x="262" y="192" width="370" height="84" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="277" y="221" font-size="14" fill="#111827" font-weight="700">What they take already</text>
+<text x="277" y="243" font-size="12.5" fill="#374151">Interactions with everything taken now, medicines from</text>
+<text x="277" y="260" font-size="12.5" fill="#374151">other doctors too.</text>
+<polygon points="260.0,234.0 250.9,229.9 250.9,238.1" fill="#245c9e"/>
+<polyline points="212.0,315.0 236.0,315.0 236.0,234.0 252.0,234.0" fill="none" stroke="#245c9e" stroke-width="2"/>
+<line x1="634" y1="234" x2="660" y2="234" stroke="#9ca3af" stroke-width="2"/>
+<rect x="262" y="292" width="370" height="84" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="277" y="321" font-size="14" fill="#111827" font-weight="700">Conditions</text>
+<text x="277" y="343" font-size="12.5" fill="#374151">Pregnancy, breastfeeding, asthma, kidneys (eGFR), heart</text>
+<text x="277" y="360" font-size="12.5" fill="#374151">failure, G6PD, suspected dengue and more.</text>
+<polygon points="260.0,334.0 250.9,329.9 250.9,338.1" fill="#245c9e"/>
+<polyline points="212.0,315.0 236.0,315.0 236.0,334.0 252.0,334.0" fill="none" stroke="#245c9e" stroke-width="2"/>
+<line x1="634" y1="334" x2="660" y2="334" stroke="#9ca3af" stroke-width="2"/>
+<rect x="262" y="392" width="370" height="84" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="277" y="421" font-size="14" fill="#111827" font-weight="700">Age and dose</text>
+<text x="277" y="443" font-size="12.5" fill="#374151">The most in a day; for a child by weight, not older than 30</text>
+<text x="277" y="460" font-size="12.5" fill="#374151">days; too young, or 65 and over.</text>
+<polygon points="260.0,434.0 250.9,429.9 250.9,438.1" fill="#245c9e"/>
+<polyline points="212.0,315.0 236.0,315.0 236.0,434.0 252.0,434.0" fill="none" stroke="#245c9e" stroke-width="2"/>
+<line x1="634" y1="434" x2="660" y2="434" stroke="#9ca3af" stroke-width="2"/>
+<rect x="262" y="492" width="370" height="67" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="277" y="521" font-size="14" fill="#111827" font-weight="700">The shelf</text>
+<text x="277" y="543" font-size="12.5" fill="#374151">Enough in stock? Past its date?</text>
+<polygon points="260.0,525.5 250.9,521.4 250.9,529.6" fill="#245c9e"/>
+<polyline points="212.0,315.0 236.0,315.0 236.0,525.5 252.0,525.5" fill="none" stroke="#245c9e" stroke-width="2"/>
+<line x1="634" y1="525.5" x2="660" y2="525.5" stroke="#9ca3af" stroke-width="2"/>
+<line x1="660" y1="134" x2="660" y2="525.5" stroke="#9ca3af" stroke-width="2"/>
+<polygon points="690.0,208.0 680.9,203.9 680.9,212.1" fill="#b91c1c"/>
+<polyline points="660.0,208.0 682.0,208.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="690.0,428.0 680.9,423.9 680.9,432.1" fill="#047857"/>
+<polyline points="660.0,428.0 682.0,428.0" fill="none" stroke="#047857" stroke-width="2"/>
+<rect x="692" y="120" width="278" height="170" rx="10" fill="#fef2f2" stroke="#dc8a8a" stroke-width="1.5"/>
+<text x="707" y="150" font-size="15" fill="#991b1b" font-weight="700">Something was found</text>
+<circle cx="710.5" cy="167.8" r="2" fill="#dc8a8a"/>
+<text x="719" y="172" font-size="12.5" fill="#374151">A red window says what, and why</text>
+<circle cx="710.5" cy="186.8" r="2" fill="#dc8a8a"/>
+<text x="719" y="191" font-size="12.5" fill="#374151">Enter goes back to the prescription</text>
+<circle cx="710.5" cy="205.8" r="2" fill="#dc8a8a"/>
+<text x="719" y="210" font-size="12.5" fill="#374151">&quot;Prescribe anyway&quot; is the doctor&#x27;s</text>
+<text x="719" y="227" font-size="12.5" fill="#374151">choice: the warning is written on the</text>
+<text x="719" y="244" font-size="12.5" fill="#374151">prescription</text>
+<rect x="692" y="372" width="278" height="112" rx="10" fill="#f0fdf4" stroke="#047857" stroke-width="2"/>
+<text x="707" y="402" font-size="15" fill="#047857" font-weight="700">Nothing was found</text>
+<text x="707" y="424" font-size="12.5" fill="#374151">It is saved. No warning doesn&#x27;t mean that</text>
+<text x="707" y="441" font-size="12.5" fill="#374151">it is safe: only common problems are</text>
+<text x="707" y="458" font-size="12.5" fill="#374151">known.</text>
+<rect x="262" y="589" width="708" height="66" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="277" y="617" font-size="13" fill="#111827" font-weight="700">Where the rules come from</text>
+<text x="277" y="639" font-size="12.5" fill="#374151">BNF, MHRA, NICE, UKMEC and the product information; the hazard log names each.</text>
+</svg>

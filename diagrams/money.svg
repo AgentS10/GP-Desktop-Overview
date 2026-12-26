@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="572" viewBox="0 0 1000 572" font-family="Noto Sans, Segoe UI, Arial, sans-serif">
+<title>The money, from a bill to the end of the day</title>
+<rect width="1000" height="572" fill="#f4f6f8"/>
+<text x="30" y="42" font-size="22" fill="#1b3559" font-weight="700">The money, from a bill to the end of the day</text>
+<text x="30" y="64" font-size="13" fill="#6b7280">Every payment is kept with its time, how it was paid and who took it; a correction is a payment back, never a change.</text>
+<rect x="30" y="92" width="210" height="138" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="45" y="122" font-size="15" fill="#111827" font-weight="700">What was done</text>
+<circle cx="48.5" cy="139.8" r="2" fill="#245c9e"/>
+<text x="57" y="144" font-size="12.5" fill="#374151">The visit</text>
+<circle cx="48.5" cy="158.8" r="2" fill="#245c9e"/>
+<text x="57" y="163" font-size="12.5" fill="#374151">Medicines given</text>
+<circle cx="48.5" cy="177.8" r="2" fill="#245c9e"/>
+<text x="57" y="182" font-size="12.5" fill="#374151">Tests, dressings, referrals</text>
+<text x="45" y="201" font-size="12.5" fill="#374151">It is offered until it is on a bill</text>
+<rect x="290" y="92" width="210" height="138" rx="10" fill="#e8f0f9" stroke="#245c9e" stroke-width="2"/>
+<text x="305" y="122" font-size="15" fill="#245c9e" font-weight="700">The bill</text>
+<circle cx="308.5" cy="139.8" r="2" fill="#245c9e"/>
+<text x="317" y="144" font-size="12.5" fill="#374151">Price and total per line</text>
+<circle cx="308.5" cy="158.8" r="2" fill="#245c9e"/>
+<text x="317" y="163" font-size="12.5" fill="#374151">A discount, or something</text>
+<text x="317" y="180" font-size="12.5" fill="#374151">added</text>
+<circle cx="308.5" cy="194.8" r="2" fill="#245c9e"/>
+<text x="317" y="199" font-size="12.5" fill="#374151">A number of its own</text>
+<rect x="550" y="92" width="210" height="138" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="565" y="122" font-size="15" fill="#111827" font-weight="700">Payments</text>
+<circle cx="568.5" cy="139.8" r="2" fill="#245c9e"/>
+<text x="577" y="144" font-size="12.5" fill="#374151">Cash, card, bank, online,</text>
+<text x="577" y="161" font-size="12.5" fill="#374151">cheque</text>
+<circle cx="568.5" cy="175.8" r="2" fill="#245c9e"/>
+<text x="577" y="180" font-size="12.5" fill="#374151">All at once or in parts</text>
+<circle cx="568.5" cy="194.8" r="2" fill="#245c9e"/>
+<text x="577" y="199" font-size="12.5" fill="#374151">A receipt, A4 or DL</text>
+<polygon points="288.0,160.0 278.9,155.9 278.9,164.1" fill="#245c9e"/>
+<polyline points="242.0,160.0 280.0,160.0" fill="none" stroke="#245c9e" stroke-width="2"/>
+<polygon points="548.0,160.0 538.9,155.9 538.9,164.1" fill="#245c9e"/>
+<polyline points="502.0,160.0 540.0,160.0" fill="none" stroke="#245c9e" stroke-width="2"/>
+<rect x="810" y="92" width="160" height="138" rx="10" fill="#fffbeb" stroke="#d9a441" stroke-width="1.5"/>
+<text x="825" y="122" font-size="15" fill="#92400e" font-weight="700">Not all paid?</text>
+<text x="825" y="144" font-size="12.5" fill="#374151">It stays owed, or</text>
+<text x="825" y="161" font-size="12.5" fill="#374151">moves to a later bill.</text>
+<text x="825" y="178" font-size="12.5" fill="#374151">It never counts twice.</text>
+<polygon points="808.0,160.0 798.9,155.9 798.9,164.1" fill="#d9a441"/>
+<polyline points="762.0,160.0 800.0,160.0" fill="none" stroke="#d9a441" stroke-width="2"/>
+<rect x="550" y="290" width="210" height="108" rx="10" fill="#e8f0f9" stroke="#245c9e" stroke-width="2"/>
+<text x="565" y="320" font-size="15" fill="#245c9e" font-weight="700">The drawer</text>
+<text x="565" y="342" font-size="12.5" fill="#374151">The change from the morning</text>
+<text x="565" y="359" font-size="12.5" fill="#374151">+ cash taken - cash spent =</text>
+<text x="565" y="376" font-size="12.5" fill="#374151">what should be in it</text>
+<polygon points="655.0,288.0 659.1,278.9 650.9,278.9" fill="#245c9e"/>
+<polyline points="655.0,232.0 655.0,280.0" fill="none" stroke="#245c9e" stroke-width="2"/>
+<text x="686" y="264" font-size="11.5" fill="#245c9e" text-anchor="middle">the cash</text>
+<rect x="290" y="290" width="210" height="108" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="305" y="320" font-size="15" fill="#111827" font-weight="700">Money spent</text>
+<circle cx="308.5" cy="337.8" r="2" fill="#245c9e"/>
+<text x="317" y="342" font-size="12.5" fill="#374151">Rent, a taxi, the tea</text>
+<circle cx="308.5" cy="356.8" r="2" fill="#245c9e"/>
+<text x="317" y="361" font-size="12.5" fill="#374151">Suppliers, from Supplier</text>
+<text x="317" y="378" font-size="12.5" fill="#374151">Purchases</text>
+<polygon points="548.0,344.0 538.9,339.9 538.9,348.1" fill="#245c9e"/>
+<polyline points="502.0,344.0 540.0,344.0" fill="none" stroke="#245c9e" stroke-width="2"/>
+<text x="524" y="334" font-size="11.5" fill="#245c9e" text-anchor="middle">cash</text>
+<rect x="550" y="450" width="210" height="94" rx="10" fill="#f0fdf4" stroke="#047857" stroke-width="2"/>
+<text x="565" y="480" font-size="15" fill="#047857" font-weight="700">End of the day</text>
+<text x="565" y="502" font-size="12.5" fill="#374151">Count the notes and coins. A</text>
+<text x="565" y="519" font-size="12.5" fill="#374151">difference is written down.</text>
+<polygon points="655.0,448.0 659.1,438.9 650.9,438.9" fill="#047857"/>
+<polyline points="655.0,400.0 655.0,440.0" fill="none" stroke="#047857" stroke-width="2"/>
+<rect x="810" y="450" width="160" height="94" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="825" y="480" font-size="15" fill="#111827" font-weight="700">Needs attention</text>
+<text x="825" y="502" font-size="12.5" fill="#374151">A day that nobody</text>
+<text x="825" y="519" font-size="12.5" fill="#374151">counted</text>
+<polygon points="808.0,497.0 798.9,492.9 798.9,501.1" fill="#9ca3af"/>
+<polyline points="762.0,497.0 800.0,497.0" fill="none" stroke="#9ca3af" stroke-width="2"/>
+<rect x="30" y="290" width="210" height="254" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="45" y="320" font-size="15" fill="#111827" font-weight="700">Reports</text>
+<circle cx="48.5" cy="337.8" r="2" fill="#245c9e"/>
+<text x="57" y="342" font-size="12.5" fill="#374151">Billed, received and spent,</text>
+<text x="57" y="359" font-size="12.5" fill="#374151">by day, week, month or year</text>
+<circle cx="48.5" cy="373.8" r="2" fill="#245c9e"/>
+<text x="57" y="378" font-size="12.5" fill="#374151">What was billed: visits,</text>
+<text x="57" y="395" font-size="12.5" fill="#374151">medicines, lab, dressings</text>
+<circle cx="48.5" cy="409.8" r="2" fill="#245c9e"/>
+<text x="57" y="414" font-size="12.5" fill="#374151">Patients a day, the</text>
+<text x="57" y="431" font-size="12.5" fill="#374151">commonest problems and</text>
+<text x="57" y="448" font-size="12.5" fill="#374151">medicines</text>
+<circle cx="48.5" cy="462.8" r="2" fill="#245c9e"/>
+<text x="57" y="467" font-size="12.5" fill="#374151">Charts, on the screen and</text>
+<text x="57" y="484" font-size="12.5" fill="#374151">on paper</text>
+<circle cx="48.5" cy="498.8" r="2" fill="#245c9e"/>
+<text x="57" y="503" font-size="12.5" fill="#374151">Excel, for the accountant</text>
+<polygon points="242.0,344.0 251.1,348.1 251.1,339.9" fill="#9ca3af"/>
+<polyline points="288.0,344.0 250.0,344.0" fill="none" stroke="#9ca3af" stroke-width="2"/>
+<text x="290" y="470" font-size="12" fill="#6b7280">Billing &gt; &quot;Money of the Day...&quot; shows all</text>
+<text x="290" y="487" font-size="12" fill="#6b7280">of this for one day. Who may see it is</text>
+<text x="290" y="504" font-size="12" fill="#6b7280">ticked for each login.</text>
+</svg>

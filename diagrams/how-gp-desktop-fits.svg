@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="Noto Sans, Segoe UI, Arial, sans-serif">
+<title>How GP Desktop fits together</title>
+<rect width="1000" height="620" fill="#f4f6f8"/>
+<text x="30" y="42" font-size="22" fill="#1b3559" font-weight="700">How GP Desktop fits together</text>
+<text x="30" y="64" font-size="13" fill="#6b7280">One practice, one set of records. Every computer shows the same patients, the same stock and the same licence.</text>
+<rect x="360" y="92" width="280" height="206" rx="10" fill="#e8f0f9" stroke="#245c9e" stroke-width="2"/>
+<text x="375" y="122" font-size="15" fill="#245c9e" font-weight="700">The doctor&#x27;s computer</text>
+<text x="375" y="144" font-size="12.5" fill="#374151">Settings &gt; Networking: &quot;Act as Server&quot;</text>
+<circle cx="378.5" cy="158.8" r="2" fill="#245c9e"/>
+<text x="387" y="163" font-size="12.5" fill="#374151">The doctor&#x27;s own login: every page</text>
+<circle cx="378.5" cy="177.8" r="2" fill="#245c9e"/>
+<text x="387" y="182" font-size="12.5" fill="#374151">All records, photos, bills and stock, in a</text>
+<text x="387" y="199" font-size="12.5" fill="#374151">database that comes with it</text>
+<text x="387" y="216" font-size="12.5" fill="#374151">(PostgreSQL), encrypted on the network</text>
+<circle cx="378.5" cy="230.8" r="2" fill="#245c9e"/>
+<text x="387" y="235" font-size="12.5" fill="#374151">Body models, clinical rules and the</text>
+<text x="387" y="252" font-size="12.5" fill="#374151">wound model run on your own</text>
+<text x="387" y="269" font-size="12.5" fill="#374151">computers, not on the internet</text>
+<rect x="30" y="108" width="230" height="126" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="45" y="138" font-size="15" fill="#111827" font-weight="700">Reception</text>
+<text x="45" y="160" font-size="12.5" fill="#374151">&quot;Connect to a server&quot;</text>
+<circle cx="48.5" cy="174.8" r="2" fill="#245c9e"/>
+<text x="57" y="179" font-size="12.5" fill="#374151">Its own logins</text>
+<circle cx="48.5" cy="193.8" r="2" fill="#245c9e"/>
+<text x="57" y="198" font-size="12.5" fill="#374151">Each login sees only the pages</text>
+<text x="57" y="215" font-size="12.5" fill="#374151">the doctor ticked for it</text>
+<polygon points="358.0,172.0 348.9,167.9 348.9,176.1" fill="#245c9e"/>
+<polygon points="262.0,172.0 271.1,176.1 271.1,167.9" fill="#245c9e"/>
+<polyline points="270.0,172.0 350.0,172.0" fill="none" stroke="#245c9e" stroke-width="2"/>
+<text x="310" y="152" font-size="11.5" fill="#245c9e" text-anchor="middle">changes show</text>
+<text x="310" y="166" font-size="11.5" fill="#245c9e" text-anchor="middle">in a second</text>
+<rect x="740" y="108" width="230" height="140" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="755" y="138" font-size="15" fill="#111827" font-weight="700">More computers</text>
+<circle cx="758.5" cy="155.8" r="2" fill="#245c9e"/>
+<text x="767" y="160" font-size="12.5" fill="#374151">The nurse, the dispensary, a</text>
+<text x="767" y="177" font-size="12.5" fill="#374151">laptop</text>
+<circle cx="758.5" cy="191.8" r="2" fill="#245c9e"/>
+<text x="767" y="196" font-size="12.5" fill="#374151">They connect by the server&#x27;s</text>
+<text x="767" y="213" font-size="12.5" fill="#374151">computer name, on the same</text>
+<text x="767" y="230" font-size="12.5" fill="#374151">network</text>
+<polygon points="738.0,172.0 728.9,167.9 728.9,176.1" fill="#245c9e"/>
+<polygon points="642.0,172.0 651.1,176.1 651.1,167.9" fill="#245c9e"/>
+<polyline points="650.0,172.0 730.0,172.0" fill="none" stroke="#245c9e" stroke-width="2"/>
+<rect x="30" y="290" width="230" height="104" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="45" y="320" font-size="15" fill="#111827" font-weight="700">Waiting-room screen</text>
+<text x="45" y="342" font-size="12.5" fill="#374151">A second monitor: the numbers</text>
+<text x="45" y="359" font-size="12.5" fill="#374151">being called, names shown as</text>
+<text x="45" y="376" font-size="12.5" fill="#374151">you choose</text>
+<polygon points="145.0,288.0 149.1,278.9 140.9,278.9" fill="#245c9e"/>
+<polyline points="145.0,236.0 145.0,280.0" fill="none" stroke="#245c9e" stroke-width="2"/>
+<rect x="360" y="344" width="280" height="146" rx="10" fill="#f0fdf4" stroke="#047857" stroke-width="2"/>
+<text x="375" y="374" font-size="15" fill="#047857" font-weight="700">Backups</text>
+<circle cx="378.5" cy="391.8" r="2" fill="#047857"/>
+<text x="387" y="396" font-size="12.5" fill="#374151">Made by the doctor&#x27;s computer, at</text>
+<text x="387" y="413" font-size="12.5" fill="#374151">sign-in and every hour when due</text>
+<circle cx="378.5" cy="427.8" r="2" fill="#047857"/>
+<text x="387" y="432" font-size="12.5" fill="#374151">Locked with the backup password</text>
+<circle cx="378.5" cy="446.8" r="2" fill="#047857"/>
+<text x="387" y="451" font-size="12.5" fill="#374151">One patient, or everything, can be</text>
+<text x="387" y="468" font-size="12.5" fill="#374151">brought back</text>
+<polygon points="500.0,342.0 504.1,332.9 495.9,332.9" fill="#047857"/>
+<polyline points="500.0,300.0 500.0,334.0" fill="none" stroke="#047857" stroke-width="2"/>
+<rect x="740" y="290" width="230" height="88" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="755" y="320" font-size="15" fill="#111827" font-weight="700">Licence</text>
+<text x="755" y="342" font-size="12.5" fill="#374151">One key for the practice, typed</text>
+<text x="755" y="359" font-size="12.5" fill="#374151">once on any of its computers</text>
+<rect x="740" y="420" width="230" height="104" rx="10" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="755" y="450" font-size="15" fill="#111827" font-weight="700">Internet (only if you want)</text>
+<text x="755" y="472" font-size="12.5" fill="#374151">SMS by your own gateway</text>
+<text x="755" y="489" font-size="12.5" fill="#374151">account, and WhatsApp links.</text>
+<text x="755" y="506" font-size="12.5" fill="#374151">Records never leave the clinic.</text>
+<polygon points="738.0,472.0 728.9,467.9 728.9,476.1" fill="#9ca3af"/>
+<polyline points="642.0,270.0 690.0,270.0 690.0,472.0 730.0,472.0" fill="none" stroke="#9ca3af" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="30" y="420" width="300" height="104" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="45" y="450" font-size="15" fill="#111827" font-weight="700">Or just one computer</text>
+<text x="45" y="472" font-size="12.5" fill="#374151">The way it starts: everything in one file on this</text>
+<text x="45" y="489" font-size="12.5" fill="#374151">computer. &quot;Act as Server&quot; later takes the</text>
+<text x="45" y="506" font-size="12.5" fill="#374151">records along.</text>
+<text x="30" y="568" font-size="12" fill="#6b7280">Update the server computer first, then the others. Data folder on each computer: %USERPROFILE%\.gp_desktop</text>
+<text x="30" y="588" font-size="12" fill="#6b7280">Wound photos are kept in the database too, so every computer can show them.</text>
+</svg>

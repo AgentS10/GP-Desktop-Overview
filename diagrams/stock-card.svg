@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="530" viewBox="0 0 1000 530" font-family="Noto Sans, Segoe UI, Arial, sans-serif">
+<title>The stock card</title>
+<rect width="1000" height="530" fill="#f4f6f8"/>
+<text x="30" y="42" font-size="22" fill="#1b3559" font-weight="700">The stock card</text>
+<text x="30" y="64" font-size="13" fill="#6b7280">No count can change without a line on the item&#x27;s card: when, how many, why, who, and what was left.</text>
+<rect x="30" y="92" width="250" height="104" rx="10" fill="#f0fdf4" stroke="#047857" stroke-width="2"/>
+<text x="45" y="122" font-size="15" fill="#047857" font-weight="700">Bought</text>
+<text x="45" y="144" font-size="12.5" fill="#374151">Supplier Purchases &gt; Add to Stock:</text>
+<text x="45" y="161" font-size="12.5" fill="#374151">cards or boxes, free items, batch and</text>
+<text x="45" y="178" font-size="12.5" fill="#374151">expiry</text>
+<rect x="30" y="214" width="250" height="72" rx="10" fill="#f0fdf4" stroke="#047857" stroke-width="2"/>
+<text x="45" y="244" font-size="15" fill="#047857" font-weight="700">Came back</text>
+<text x="45" y="266" font-size="12.5" fill="#374151">A prescription changed or deleted</text>
+<rect x="30" y="304" width="250" height="72" rx="10" fill="#f0fdf4" stroke="#047857" stroke-width="2"/>
+<text x="45" y="334" font-size="15" fill="#047857" font-weight="700">Counted</text>
+<text x="45" y="356" font-size="12.5" fill="#374151">More on the shelf than it said</text>
+<polygon points="366.0,230.0 356.9,225.9 356.9,234.1" fill="#047857"/>
+<polyline points="282.0,144.0 318.0,144.0 318.0,230.0 358.0,230.0" fill="none" stroke="#047857" stroke-width="2"/>
+<polygon points="366.0,230.0 356.9,225.9 356.9,234.1" fill="#047857"/>
+<polyline points="282.0,250.0 318.0,250.0 318.0,230.0 358.0,230.0" fill="none" stroke="#047857" stroke-width="2"/>
+<polygon points="366.0,230.0 356.9,225.9 356.9,234.1" fill="#047857"/>
+<polyline points="282.0,340.0 318.0,340.0 318.0,230.0 358.0,230.0" fill="none" stroke="#047857" stroke-width="2"/>
+<rect x="368" y="160" width="264" height="142" rx="10" fill="#e8f0f9" stroke="#245c9e" stroke-width="2"/>
+<text x="383" y="190" font-size="15" fill="#245c9e" font-weight="700">On the shelf</text>
+<circle cx="386.5" cy="207.8" r="2" fill="#245c9e"/>
+<text x="395" y="212" font-size="12.5" fill="#374151">How many tablets, or ml</text>
+<circle cx="386.5" cy="226.8" r="2" fill="#245c9e"/>
+<text x="395" y="231" font-size="12.5" fill="#374151">Batch and expiry</text>
+<circle cx="386.5" cy="245.8" r="2" fill="#245c9e"/>
+<text x="395" y="250" font-size="12.5" fill="#374151">Cost and price</text>
+<circle cx="386.5" cy="264.8" r="2" fill="#245c9e"/>
+<text x="395" y="269" font-size="12.5" fill="#374151">The level to order again</text>
+<rect x="720" y="92" width="250" height="88" rx="10" fill="#fef2f2" stroke="#dc8a8a" stroke-width="1.5"/>
+<text x="735" y="122" font-size="15" fill="#991b1b" font-weight="700">Given</text>
+<text x="735" y="144" font-size="12.5" fill="#374151">On a prescription, or straight on a</text>
+<text x="735" y="161" font-size="12.5" fill="#374151">bill</text>
+<rect x="720" y="198" width="250" height="72" rx="10" fill="#fef2f2" stroke="#dc8a8a" stroke-width="1.5"/>
+<text x="735" y="228" font-size="15" fill="#991b1b" font-weight="700">Used</text>
+<text x="735" y="250" font-size="12.5" fill="#374151">For a dressing: it is billed as well</text>
+<rect x="720" y="288" width="250" height="88" rx="10" fill="#fef2f2" stroke="#dc8a8a" stroke-width="1.5"/>
+<text x="735" y="318" font-size="15" fill="#991b1b" font-weight="700">Thrown away, or missing</text>
+<text x="735" y="340" font-size="12.5" fill="#374151">Past its date, broken, fewer than it</text>
+<text x="735" y="357" font-size="12.5" fill="#374151">said</text>
+<polygon points="718.0,136.0 708.9,131.9 708.9,140.1" fill="#b91c1c"/>
+<polyline points="634.0,230.0 680.0,230.0 680.0,136.0 710.0,136.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="718.0,234.0 708.9,229.9 708.9,238.1" fill="#b91c1c"/>
+<polyline points="634.0,230.0 680.0,230.0 680.0,234.0 710.0,234.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="718.0,332.0 708.9,327.9 708.9,336.1" fill="#b91c1c"/>
+<polyline points="634.0,230.0 680.0,230.0 680.0,332.0 710.0,332.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<rect x="368" y="410" width="264" height="92" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="383" y="440" font-size="15" fill="#111827" font-weight="700">The card</text>
+<text x="383" y="462" font-size="12.5" fill="#374151">Every line since the item was added, as</text>
+<text x="383" y="479" font-size="12.5" fill="#374151">a list and a curve. Print it.</text>
+<polygon points="500.0,408.0 504.1,398.9 495.9,398.9" fill="#245c9e"/>
+<polyline points="500.0,304.0 500.0,400.0" fill="none" stroke="#245c9e" stroke-width="2"/>
+<rect x="30" y="410" width="290" height="92" rx="10" fill="#fffbeb" stroke="#d9a441" stroke-width="1.5"/>
+<text x="45" y="440" font-size="15" fill="#92400e" font-weight="700">Running low, or out of date soon</text>
+<text x="45" y="462" font-size="12.5" fill="#374151">On the Dashboard and in Inventory; the</text>
+<text x="45" y="479" font-size="12.5" fill="#374151">reorder list goes to the supplier</text>
+<polygon points="322.0,456.0 331.1,460.1 331.1,451.9" fill="#d9a441"/>
+<polyline points="366.0,456.0 330.0,456.0" fill="none" stroke="#d9a441" stroke-width="2"/>
+<polygon points="28.0,144.0 18.9,139.9 18.9,148.1" fill="#d9a441"/>
+<polyline points="28.0,456.0 12.0,456.0 12.0,144.0 20.0,144.0" fill="none" stroke="#d9a441" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="680" y="430" font-size="12" fill="#6b7280">Never more leaves the shelf than was there: 30</text>
+<text x="680" y="447" font-size="12" fill="#6b7280">given with 10 left takes 10, and 10 come back if it is</text>
+<text x="680" y="464" font-size="12" fill="#6b7280">undone.</text>
+</svg>

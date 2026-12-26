@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="519" viewBox="0 0 1000 519" font-family="Noto Sans, Segoe UI, Arial, sans-serif">
+<title>A lab test, until somebody acted on it</title>
+<rect width="1000" height="519" fill="#f4f6f8"/>
+<text x="30" y="42" font-size="22" fill="#1b3559" font-weight="700">A lab test, until somebody acted on it</text>
+<text x="30" y="64" font-size="13" fill="#6b7280">A result that nobody looked at is a known cause of harm. So each one waits until the doctor says what was done.</text>
+<rect x="30" y="92" width="172" height="155" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="45" y="122" font-size="15" fill="#111827" font-weight="700">1. Ordered</text>
+<text x="45" y="139" font-size="12" fill="#6b7280">(doctor)</text>
+<circle cx="48.5" cy="156.8" r="2" fill="#245c9e"/>
+<text x="57" y="161" font-size="12.5" fill="#374151">From the note, the</text>
+<text x="57" y="178" font-size="12.5" fill="#374151">visit or Laboratory</text>
+<circle cx="48.5" cy="192.8" r="2" fill="#245c9e"/>
+<text x="57" y="197" font-size="12.5" fill="#374151">Ready panels: blood</text>
+<text x="57" y="214" font-size="12.5" fill="#374151">count, lipids, kidneys,</text>
+<text x="57" y="231" font-size="12.5" fill="#374151">liver...</text>
+<rect x="220" y="92" width="172" height="155" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="235" y="122" font-size="15" fill="#111827" font-weight="700">2. Sample taken</text>
+<text x="235" y="139" font-size="12" fill="#6b7280">(staff)</text>
+<circle cx="238.5" cy="156.8" r="2" fill="#245c9e"/>
+<text x="247" y="161" font-size="12.5" fill="#374151">It can be billed from</text>
+<text x="247" y="178" font-size="12.5" fill="#374151">now on</text>
+<circle cx="238.5" cy="192.8" r="2" fill="#245c9e"/>
+<text x="247" y="197" font-size="12.5" fill="#374151">&quot;Waiting for&quot; on the</text>
+<text x="247" y="214" font-size="12.5" fill="#374151">patient&#x27;s page</text>
+<polygon points="219.0,169.5 209.9,165.4 209.9,173.6" fill="#245c9e"/>
+<polyline points="203.0,169.5 211.0,169.5" fill="none" stroke="#245c9e" stroke-width="2"/>
+<rect x="410" y="92" width="172" height="155" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="425" y="122" font-size="15" fill="#111827" font-weight="700">3. Result typed in</text>
+<text x="425" y="139" font-size="12" fill="#6b7280">(staff)</text>
+<circle cx="428.5" cy="156.8" r="2" fill="#245c9e"/>
+<text x="437" y="161" font-size="12.5" fill="#374151">Each value beside its</text>
+<text x="437" y="178" font-size="12.5" fill="#374151">usual range</text>
+<circle cx="428.5" cy="192.8" r="2" fill="#245c9e"/>
+<text x="437" y="197" font-size="12.5" fill="#374151">Low and high are</text>
+<text x="437" y="214" font-size="12.5" fill="#374151">marked</text>
+<polygon points="409.0,169.5 399.9,165.4 399.9,173.6" fill="#245c9e"/>
+<polyline points="393.0,169.5 401.0,169.5" fill="none" stroke="#245c9e" stroke-width="2"/>
+<rect x="600" y="92" width="172" height="155" rx="10" fill="#e8f0f9" stroke="#245c9e" stroke-width="2"/>
+<text x="615" y="122" font-size="15" fill="#245c9e" font-weight="700">4. Looked at</text>
+<text x="615" y="139" font-size="12" fill="#6b7280">(doctor)</text>
+<circle cx="618.5" cy="156.8" r="2" fill="#245c9e"/>
+<text x="627" y="161" font-size="12.5" fill="#374151">Results to Look At,</text>
+<text x="627" y="178" font-size="12.5" fill="#374151">those out of range</text>
+<text x="627" y="195" font-size="12.5" fill="#374151">first</text>
+<circle cx="618.5" cy="209.8" r="2" fill="#245c9e"/>
+<text x="627" y="214" font-size="12.5" fill="#374151">What was done is</text>
+<text x="627" y="231" font-size="12.5" fill="#374151">chosen</text>
+<polygon points="599.0,169.5 589.9,165.4 589.9,173.6" fill="#245c9e"/>
+<polyline points="583.0,169.5 591.0,169.5" fill="none" stroke="#245c9e" stroke-width="2"/>
+<rect x="790" y="92" width="172" height="155" rx="10" fill="#f0fdf4" stroke="#047857" stroke-width="2"/>
+<text x="805" y="122" font-size="15" fill="#047857" font-weight="700">5. Done</text>
+<circle cx="808.5" cy="139.8" r="2" fill="#047857"/>
+<text x="817" y="144" font-size="12.5" fill="#374151">Told the patient</text>
+<circle cx="808.5" cy="158.8" r="2" fill="#047857"/>
+<text x="817" y="163" font-size="12.5" fill="#374151">Repeat, treat, refer</text>
+<circle cx="808.5" cy="177.8" r="2" fill="#047857"/>
+<text x="817" y="182" font-size="12.5" fill="#374151">Nothing needed</text>
+<polygon points="789.0,169.5 779.9,165.4 779.9,173.6" fill="#245c9e"/>
+<polyline points="773.0,169.5 781.0,169.5" fill="none" stroke="#245c9e" stroke-width="2"/>
+<rect x="220" y="291" width="352" height="82" rx="10" fill="#fffbeb" stroke="#d9a441" stroke-width="1.5"/>
+<text x="235" y="321" font-size="15" fill="#92400e" font-weight="700">Nobody looked yet?</text>
+<text x="235" y="343" font-size="12.5" fill="#374151">&quot;Needs attention&quot; says so every day, and the number</text>
+<text x="235" y="360" font-size="12.5" fill="#374151">beside Laboratory in the menu stays</text>
+<polygon points="574.0,332.0 583.1,336.1 583.1,327.9" fill="#d9a441"/>
+<polyline points="676.0,249.0 676.0,332.0 582.0,332.0" fill="none" stroke="#d9a441" stroke-width="2"/>
+<rect x="610" y="369" width="360" height="66" rx="10" fill="#fffbeb" stroke="#d9a441" stroke-width="1.5"/>
+<text x="625" y="399" font-size="15" fill="#92400e" font-weight="700">Changed afterwards?</text>
+<text x="625" y="421" font-size="12.5" fill="#374151">It is a new result: it waits to be looked at again</text>
+<polygon points="704.0,250.0 699.9,259.1 708.1,259.1" fill="#d9a441"/>
+<polyline points="790.0,367.0 790.0,297.0 704.0,297.0 704.0,258.0" fill="none" stroke="#d9a441" stroke-width="2"/>
+<rect x="30" y="403" width="542" height="88" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="45" y="433" font-size="15" fill="#111827" font-weight="700">The values also go to</text>
+<text x="45" y="455" font-size="12.5" fill="#374151">Patient History, the trends, the diabetes review, the blood tests due for medicines, the</text>
+<text x="45" y="472" font-size="12.5" fill="#374151">kidney checks when you prescribe, the printed report</text>
+</svg>

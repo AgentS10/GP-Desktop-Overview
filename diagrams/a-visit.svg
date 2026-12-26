@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="549" viewBox="0 0 1000 549" font-family="Noto Sans, Segoe UI, Arial, sans-serif">
+<title>A visit, from the front desk to the bill and after</title>
+<rect width="1000" height="549" fill="#f4f6f8"/>
+<text x="30" y="42" font-size="22" fill="#1b3559" font-weight="700">A visit, from the front desk to the bill and after</text>
+<text x="30" y="64" font-size="13" fill="#6b7280">Who does each step stands in brackets. What was done in one step is already there in the next.</text>
+<rect x="30" y="92" width="172" height="191" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="45" y="122" font-size="15" fill="#111827" font-weight="700">1. Front desk</text>
+<text x="45" y="139" font-size="12" fill="#6b7280">(reception)</text>
+<circle cx="48.5" cy="156.8" r="2" fill="#245c9e"/>
+<text x="57" y="161" font-size="12.5" fill="#374151">Find or register the</text>
+<text x="57" y="178" font-size="12.5" fill="#374151">patient; one who is</text>
+<text x="57" y="195" font-size="12.5" fill="#374151">there already is</text>
+<text x="57" y="212" font-size="12.5" fill="#374151">pointed out</text>
+<circle cx="48.5" cy="226.8" r="2" fill="#245c9e"/>
+<text x="57" y="231" font-size="12.5" fill="#374151">Booking, or a walk-in</text>
+<circle cx="48.5" cy="245.8" r="2" fill="#245c9e"/>
+<text x="57" y="250" font-size="12.5" fill="#374151">A number in the</text>
+<text x="57" y="267" font-size="12.5" fill="#374151">waiting room</text>
+<rect x="220" y="92" width="172" height="191" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="235" y="122" font-size="15" fill="#111827" font-weight="700">2. At a glance</text>
+<text x="235" y="139" font-size="12" fill="#6b7280">(everybody)</text>
+<circle cx="238.5" cy="156.8" r="2" fill="#245c9e"/>
+<text x="247" y="161" font-size="12.5" fill="#374151">What must be seen</text>
+<text x="247" y="178" font-size="12.5" fill="#374151">first, allergies,</text>
+<text x="247" y="195" font-size="12.5" fill="#374151">medicines</text>
+<circle cx="238.5" cy="209.8" r="2" fill="#245c9e"/>
+<text x="247" y="214" font-size="12.5" fill="#374151">Last readings, results</text>
+<circle cx="238.5" cy="228.8" r="2" fill="#245c9e"/>
+<text x="247" y="233" font-size="12.5" fill="#374151">What is due and</text>
+<text x="247" y="250" font-size="12.5" fill="#374151">owed</text>
+<polygon points="219.0,187.5 209.9,183.4 209.9,191.6" fill="#245c9e"/>
+<polyline points="203.0,187.5 211.0,187.5" fill="none" stroke="#245c9e" stroke-width="2"/>
+<rect x="410" y="92" width="172" height="191" rx="10" fill="#e8f0f9" stroke="#245c9e" stroke-width="2"/>
+<text x="425" y="122" font-size="15" fill="#245c9e" font-weight="700">3. The note</text>
+<text x="425" y="139" font-size="12" fill="#6b7280">(doctor)</text>
+<circle cx="428.5" cy="156.8" r="2" fill="#245c9e"/>
+<text x="437" y="161" font-size="12.5" fill="#374151">Complaint, findings,</text>
+<text x="437" y="178" font-size="12.5" fill="#374151">diagnosis, plan</text>
+<circle cx="428.5" cy="192.8" r="2" fill="#245c9e"/>
+<text x="437" y="197" font-size="12.5" fill="#374151">Clinical tools and 3D</text>
+<text x="437" y="214" font-size="12.5" fill="#374151">body diagrams</text>
+<circle cx="428.5" cy="228.8" r="2" fill="#245c9e"/>
+<text x="437" y="233" font-size="12.5" fill="#374151">Kept as a draft while</text>
+<text x="437" y="250" font-size="12.5" fill="#374151">you write</text>
+<polygon points="409.0,187.5 399.9,183.4 399.9,191.6" fill="#245c9e"/>
+<polyline points="393.0,187.5 401.0,187.5" fill="none" stroke="#245c9e" stroke-width="2"/>
+<rect x="600" y="92" width="172" height="191" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="615" y="122" font-size="15" fill="#111827" font-weight="700">4. What follows</text>
+<text x="615" y="139" font-size="12" fill="#6b7280">(doctor)</text>
+<circle cx="618.5" cy="156.8" r="2" fill="#245c9e"/>
+<text x="627" y="161" font-size="12.5" fill="#374151">Medicines, with the</text>
+<text x="627" y="178" font-size="12.5" fill="#374151">safety checks</text>
+<circle cx="618.5" cy="192.8" r="2" fill="#245c9e"/>
+<text x="627" y="197" font-size="12.5" fill="#374151">Tests, referral,</text>
+<text x="627" y="214" font-size="12.5" fill="#374151">dressing</text>
+<circle cx="618.5" cy="228.8" r="2" fill="#245c9e"/>
+<text x="627" y="233" font-size="12.5" fill="#374151">Certificate, letter,</text>
+<text x="627" y="250" font-size="12.5" fill="#374151">consent, H 544</text>
+<polygon points="599.0,187.5 589.9,183.4 589.9,191.6" fill="#245c9e"/>
+<polyline points="583.0,187.5 591.0,187.5" fill="none" stroke="#245c9e" stroke-width="2"/>
+<rect x="790" y="92" width="172" height="191" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="805" y="122" font-size="15" fill="#111827" font-weight="700">5. The bill</text>
+<text x="805" y="139" font-size="12" fill="#6b7280">(reception)</text>
+<circle cx="808.5" cy="156.8" r="2" fill="#245c9e"/>
+<text x="817" y="161" font-size="12.5" fill="#374151">Everything not billed</text>
+<text x="817" y="178" font-size="12.5" fill="#374151">yet is on it</text>
+<circle cx="808.5" cy="192.8" r="2" fill="#245c9e"/>
+<text x="817" y="197" font-size="12.5" fill="#374151">The stock comes off</text>
+<circle cx="808.5" cy="211.8" r="2" fill="#245c9e"/>
+<text x="817" y="216" font-size="12.5" fill="#374151">Cash, card, online or</text>
+<text x="817" y="233" font-size="12.5" fill="#374151">in parts</text>
+<polygon points="789.0,187.5 779.9,183.4 779.9,191.6" fill="#245c9e"/>
+<polyline points="773.0,187.5 781.0,187.5" fill="none" stroke="#245c9e" stroke-width="2"/>
+<polygon points="496.0,317.0 500.1,307.9 491.9,307.9" fill="#9ca3af"/>
+<polyline points="496.0,285.0 496.0,309.0" fill="none" stroke="#9ca3af" stroke-width="2"/>
+<rect x="30" y="319" width="932" height="85" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="45" y="349" font-size="15" fill="#111827" font-weight="700">On the patient&#x27;s record afterwards</text>
+<text x="45" y="371" font-size="12.5" fill="#374151">Patient History shows every visit, medicine, result, photo, paper and bill by day; Trends draws the readings; Changes to records keeps what was changed,</text>
+<text x="45" y="388" font-size="12.5" fill="#374151">by whom and when. Each login only sees its own pages.</text>
+<rect x="30" y="434" width="300" height="87" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="45" y="464" font-size="15" fill="#111827" font-weight="700">Until the next visit</text>
+<circle cx="48.5" cy="481.8" r="2" fill="#245c9e"/>
+<text x="57" y="486" font-size="12.5" fill="#374151">Next appointment, reminder</text>
+<circle cx="48.5" cy="500.8" r="2" fill="#245c9e"/>
+<text x="57" y="505" font-size="12.5" fill="#374151">SMS the day before</text>
+<rect x="346" y="434" width="300" height="87" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="361" y="464" font-size="15" fill="#111827" font-weight="700">Results come in</text>
+<circle cx="364.5" cy="481.8" r="2" fill="#245c9e"/>
+<text x="373" y="486" font-size="12.5" fill="#374151">They wait until the doctor says what was</text>
+<text x="373" y="503" font-size="12.5" fill="#374151">done</text>
+<rect x="662" y="434" width="300" height="87" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="677" y="464" font-size="15" fill="#111827" font-weight="700">Who should come back</text>
+<circle cx="680.5" cy="481.8" r="2" fill="#245c9e"/>
+<text x="689" y="486" font-size="12.5" fill="#374151">Repeat medicines, diabetes checks, blood</text>
+<text x="689" y="503" font-size="12.5" fill="#374151">tests for medicines, vaccinations</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="477" viewBox="0 0 1000 477" font-family="Noto Sans, Segoe UI, Arial, sans-serif">
+<title>A wound, from the first visit until it has healed</title>
+<rect width="1000" height="477" fill="#f4f6f8"/>
+<text x="30" y="42" font-size="22" fill="#1b3559" font-weight="700">A wound, from the first visit until it has healed</text>
+<text x="30" y="64" font-size="13" fill="#6b7280">One wound is one record, whoever dresses it: the photos, the sizes, the dressings and the end of it stay together.</text>
+<rect x="30" y="92" width="216" height="157" rx="10" fill="#e8f0f9" stroke="#245c9e" stroke-width="2"/>
+<text x="45" y="122" font-size="15" fill="#245c9e" font-weight="700">1. First visit</text>
+<text x="45" y="139" font-size="12" fill="#6b7280">(doctor)</text>
+<circle cx="48.5" cy="156.8" r="2" fill="#245c9e"/>
+<text x="57" y="161" font-size="12.5" fill="#374151">Photo, site, length and width</text>
+<circle cx="48.5" cy="175.8" r="2" fill="#245c9e"/>
+<text x="57" y="180" font-size="12.5" fill="#374151">What it looks like (the wound</text>
+<text x="57" y="197" font-size="12.5" fill="#374151">model only suggests)</text>
+<circle cx="48.5" cy="211.8" r="2" fill="#245c9e"/>
+<text x="57" y="216" font-size="12.5" fill="#374151">A diabetic foot: painted on</text>
+<text x="57" y="233" font-size="12.5" fill="#374151">the 3D foot</text>
+<rect x="268" y="92" width="216" height="157" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="283" y="122" font-size="15" fill="#111827" font-weight="700">2. Dressings</text>
+<text x="283" y="139" font-size="12" fill="#6b7280">(nurse or doctor)</text>
+<circle cx="286.5" cy="156.8" r="2" fill="#245c9e"/>
+<text x="295" y="161" font-size="12.5" fill="#374151">Dressing Visit: what was</text>
+<text x="295" y="178" font-size="12.5" fill="#374151">used, how it looks</text>
+<circle cx="286.5" cy="192.8" r="2" fill="#245c9e"/>
+<text x="295" y="197" font-size="12.5" fill="#374151">Its stock goes on the bill</text>
+<circle cx="286.5" cy="211.8" r="2" fill="#245c9e"/>
+<text x="295" y="216" font-size="12.5" fill="#374151">When to come again</text>
+<polygon points="267.0,170.5 257.9,166.4 257.9,174.6" fill="#245c9e"/>
+<polyline points="247.0,170.5 259.0,170.5" fill="none" stroke="#245c9e" stroke-width="2"/>
+<rect x="506" y="92" width="216" height="157" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="521" y="122" font-size="15" fill="#111827" font-weight="700">3. Measured again</text>
+<text x="521" y="139" font-size="12" fill="#6b7280">(nurse or doctor)</text>
+<circle cx="524.5" cy="156.8" r="2" fill="#245c9e"/>
+<text x="533" y="161" font-size="12.5" fill="#374151">The same wound, week by</text>
+<text x="533" y="178" font-size="12.5" fill="#374151">week</text>
+<circle cx="524.5" cy="192.8" r="2" fill="#245c9e"/>
+<text x="533" y="197" font-size="12.5" fill="#374151">The healing chart shows</text>
+<text x="533" y="214" font-size="12.5" fill="#374151">whether it shrinks</text>
+<polygon points="505.0,170.5 495.9,166.4 495.9,174.6" fill="#245c9e"/>
+<polyline points="485.0,170.5 497.0,170.5" fill="none" stroke="#245c9e" stroke-width="2"/>
+<rect x="744" y="92" width="216" height="157" rx="10" fill="#f0fdf4" stroke="#047857" stroke-width="2"/>
+<text x="759" y="122" font-size="15" fill="#047857" font-weight="700">4. Discharged</text>
+<text x="759" y="139" font-size="12" fill="#6b7280">(doctor)</text>
+<circle cx="762.5" cy="156.8" r="2" fill="#047857"/>
+<text x="771" y="161" font-size="12.5" fill="#374151">Healed, referred, admitted,</text>
+<text x="771" y="178" font-size="12.5" fill="#374151">stopped coming...</text>
+<circle cx="762.5" cy="192.8" r="2" fill="#047857"/>
+<text x="771" y="197" font-size="12.5" fill="#374151">The advice given</text>
+<circle cx="762.5" cy="211.8" r="2" fill="#047857"/>
+<text x="771" y="216" font-size="12.5" fill="#374151">A summary to print</text>
+<polygon points="743.0,170.5 733.9,166.4 733.9,174.6" fill="#245c9e"/>
+<polyline points="723.0,170.5 735.0,170.5" fill="none" stroke="#245c9e" stroke-width="2"/>
+<polygon points="376.0,252.0 371.9,261.1 380.1,261.1" fill="#245c9e"/>
+<polyline points="600.0,251.0 600.0,275.0 376.0,275.0 376.0,260.0" fill="none" stroke="#245c9e" stroke-width="2"/>
+<text x="488" y="293" font-size="11.5" fill="#245c9e" text-anchor="middle">until it has healed</text>
+<polygon points="650.0,315.0 654.1,305.9 645.9,305.9" fill="#d9a441"/>
+<polyline points="650.0,251.0 650.0,307.0" fill="none" stroke="#d9a441" stroke-width="2"/>
+<polygon points="138.0,315.0 142.1,305.9 133.9,305.9" fill="#b91c1c"/>
+<polyline points="138.0,251.0 138.0,307.0" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="852.0,315.0 856.1,305.9 847.9,305.9" fill="#9ca3af"/>
+<polyline points="852.0,251.0 852.0,307.0" fill="none" stroke="#9ca3af" stroke-width="2"/>
+<rect x="268" y="317" width="454" height="82" rx="10" fill="#fffbeb" stroke="#d9a441" stroke-width="1.5"/>
+<text x="283" y="347" font-size="15" fill="#92400e" font-weight="700">Not half the size after four weeks?</text>
+<text x="283" y="369" font-size="12.5" fill="#374151">The chart says so in amber: look at the pressure, the blood flow,</text>
+<text x="283" y="386" font-size="12.5" fill="#374151">infection and sugar again</text>
+<rect x="30" y="317" width="216" height="132" rx="10" fill="#fef2f2" stroke="#dc8a8a" stroke-width="1.5"/>
+<text x="45" y="347" font-size="15" fill="#991b1b" font-weight="700">Danger signs</text>
+<text x="45" y="369" font-size="12.5" fill="#374151">Sepsis, dead tissue, spreading</text>
+<text x="45" y="386" font-size="12.5" fill="#374151">infection, poor blood flow:</text>
+<text x="45" y="403" font-size="12.5" fill="#374151">hospital, today. The foot</text>
+<text x="45" y="420" font-size="12.5" fill="#374151">examination says it first.</text>
+<rect x="744" y="317" width="216" height="132" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="759" y="347" font-size="15" fill="#111827" font-weight="700">It comes back</text>
+<text x="759" y="369" font-size="12.5" fill="#374151">A new visit to the same place</text>
+<text x="759" y="386" font-size="12.5" fill="#374151">begins a new record; the old</text>
+<text x="759" y="403" font-size="12.5" fill="#374151">one stays in Patient History</text>
+<text x="268" y="419" font-size="12" fill="#6b7280">A wound that was only dressed, never photographed, can be discharged as</text>
+<text x="268" y="436" font-size="12" fill="#6b7280">well. The numbers: IWGDF 2023, NICE NG19, Sheehan 2003.</text>
+</svg>

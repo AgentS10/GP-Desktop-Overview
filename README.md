@@ -12,8 +12,8 @@ working clinics. I can give reviewers read access on request.
 All patient data in the screenshots is fictional: "Demo Medical Centre" and its
 patients are made up for these pictures.
 
-Current version: 1.6.17 (December 2026). MYHEALTH CLINIC runs its own 1.3
-branch (1.3.21) with the older layout.
+Current version: 2.0 (December 2026). MYHEALTH CLINIC runs its own 1.3
+branch (1.3.23) with the older layout.
 
 ## Who uses it and how
 
@@ -36,16 +36,17 @@ optional SMS gateway for messages to patients.
   several PCs (encrypted connections, live updates with LISTEN/NOTIFY, and
   protection against two computers overwriting each other's changes)
 - Three.js inside Qt WebEngine for the 3D foot used in the foot examination
-  (bones, muscles and vessels from BodyParts3D, © DBCLS, CC BY 4.0)
+  (bones, muscles and vessels from BodyParts3D, © DBCLS, CC BY 4.0) and for the
+  3D body diagrams (from the Blender Studio Human Base Meshes, CC0)
 - A diabetic foot ulcer image classifier (EfficientNet-B0, trained in PyTorch,
   run in the app with ONNX Runtime)
 - AES-256-GCM (Python `cryptography`) for password-locked backups
 - HL7 FHIR R4 export of a patient's record, with LOINC codes for vital signs
 - PyInstaller and Inno Setup for the Windows installer
-- pytest: about 940 tests, run on the single-PC setup and again against
+- pytest: about 1,260 tests, run on the single-PC setup and again against
   PostgreSQL
 
-The code base is about 53,000 lines of Python, not counting tests.
+The code base is about 64,000 lines of Python, not counting tests.
 
 ## Main features
 
@@ -53,9 +54,16 @@ The code base is about 53,000 lines of Python, not counting tests.
 - Patient registration with Sri Lankan NIC checks (date of birth and sex read
   from the number), the Personal Health Number with its check digit, a record
   number and a patient card with a QR code
+- The patient at a glance when a visit is opened: allergies, conditions, the
+  medicines they take now, last readings, results nobody has looked at, checks
+  due and what is owed, each login only the lines of its own pages
+- Somebody who may be registered already is pointed out, and two records of one
+  person can be joined
 - Find anyone from any page with Ctrl+K: a name, phone number, NIC or PHN
-- Appointments with each patient's appointment history, a token queue and a
-  waiting-room display for a second screen
+- Appointments with each patient's appointment history, closed days (Poya,
+  holidays) and a warning when somebody is booked twice on a day or a time is
+  taken; a token queue with the urgent ones first, and a waiting-room display
+  for a second screen
 - Reminders the doctor sets during a visit, such as "bring the FBC report in
   3 days", with a list of who came and who did not
 - Medicine monitoring: the blood tests a patient's medicines need (kidney function
@@ -71,6 +79,15 @@ The code base is about 53,000 lines of Python, not counting tests.
 **Clinical records**
 - SOAP notes with vitals, grouped investigations, known-condition ticks, note
   templates, and allergies, medical history and outside medicines at the top
+- Findings marked on 17 pictures of the body in 3D (chest, abdomen, eyes, ears,
+  throat, teeth, lymph nodes, joints, bones, hands and more), a pain assessment
+  with the warning signs to ask about, and joint movement against the usual
+  values by age and sex; saved, printed and compared with the last visit
+- Results to look at: a result waits until the doctor says what was done about
+  it; a blood count is typed value by value, each against its own range
+- Letters filled in from the record, consents and refusals signed on the screen,
+  and the notification form for diseases that have to be reported
+- A note being written is kept as a draft, so a power cut loses nothing
 - Scores worked out from the note: BMI with South Asian cut-offs, eGFR
   (CKD-EPI 2009), NEWS2, and 10-year heart risk (WHO 2019 chart for South-East
   Asia and the ACC/AHA ASCVD score)
@@ -104,12 +121,17 @@ The code base is about 53,000 lines of Python, not counting tests.
   child, checked on every prescription and bill
 - How to take each medicine printed in Sinhala or Tamil
 - A dose calculator for syrups and part tablets
-- Dispensary stock with reorder levels and expiry dates
+- Checks against what the patient takes now, for as long as each supply lasts;
+  a medicine or a dose that can't be checked says so
+- Dispensary stock with reorder levels and expiry dates, and a stock card: every
+  change of a count with why, who and what was left
 - Supplier purchases, part payments and payment due dates
 
 **Billing, reports and admin**
 - Bills in LKR built from the visit, payments and part payments
-- Daily and monthly reports, with Excel export
+- The money of the day: every payment by how it was paid, expenses, and the
+  count of the drawer
+- Daily and monthly reports with charts, and Excel export
 - Medical certificates worded to SLMC guidance
 - Staff logins where the doctor ticks every page and action each person may
   use, with ready-made sets (Receptionist, Nurse, Dispenser, Lab assistant,
@@ -123,6 +145,18 @@ The code base is about 53,000 lines of Python, not counting tests.
   sizes, colours, contrast, date format, a narrow menu and a dark mode
 - Lists you can arrange: drag columns wider or into another order, hide or
   reset them, remembered on each computer
+
+## How it works
+
+![A visit, from the front desk to the bill and after](diagrams/a-visit.svg)
+
+More diagrams: [what is checked when prescribing](diagrams/prescribing-checks.svg),
+[a lab result until somebody acted on it](diagrams/lab-result.svg),
+[a wound from its first visit to its discharge](diagrams/wound-care.svg),
+[the money of a day](diagrams/money.svg), [the stock card](diagrams/stock-card.svg),
+[one computer or several](diagrams/computers.svg), [backups](diagrams/backups.svg),
+[requests about data](diagrams/data-requests.svg) and
+[how it all fits together](diagrams/how-gp-desktop-fits.svg).
 
 ## Screenshots
 
@@ -153,6 +187,22 @@ The code base is about 53,000 lines of Python, not counting tests.
 | Medical records | Prescription in Sinhala |
 |---|---|
 | ![Medical records](screenshots/10-medical-records.png) | ![Prescription in Sinhala](screenshots/31-print-prescription-sinhala.png) |
+
+### Opening a visit, and the body in 3D
+
+![The patient at a glance](screenshots/40-visit-at-a-glance.png)
+
+| Findings on the chest | Where it hurts, how much, where it goes to |
+|---|---|
+| ![Chest](screenshots/41-chest-findings.png) | ![Pain](screenshots/42-pain-on-the-body.png) |
+
+| Seventeen pictures and the tools that fit the patient | Joint movement |
+|---|---|
+| ![Body diagrams](screenshots/43-body-diagrams.png) | ![Joint movement](screenshots/44-joint-movement.png) |
+
+| A letter that filled itself in | Consent signed on the screen |
+|---|---|
+| ![Letter](screenshots/45-letter.png) | ![Consent](screenshots/46-consent.png) |
 
 ### Diabetic foot examination
 
@@ -186,7 +236,13 @@ The code base is about 53,000 lines of Python, not counting tests.
 |---|---|
 | ![Inventory](screenshots/20-inventory.png) | ![Supplier purchases](screenshots/21-supplier-purchases.png) |
 
-![Reports](screenshots/22-reports.png)
+| Results to look at | The money of the day |
+|---|---|
+| ![Results to look at](screenshots/47-results-to-look-at.png) | ![Money of the day](screenshots/48-money-of-the-day.png) |
+
+| The stock card | Reports |
+|---|---|
+| ![Stock card](screenshots/49-stock-card.png) | ![Reports](screenshots/22-reports.png) |
 
 ### Staff, security and look
 
@@ -226,9 +282,9 @@ The code base is about 53,000 lines of Python, not counting tests.
 
 ### How it fits together
 
-![How GP Desktop fits together](screenshots/39-how-it-fits.svg)
+![How GP Desktop fits together](diagrams/how-gp-desktop-fits.svg)
 
-### The MYHEALTH CLINIC build (1.3.21)
+### The MYHEALTH CLINIC build (1.3.23)
 
 MYHEALTH CLINIC uses its own branch of GP Desktop. It has the same records,
 prescribing, dispensary and billing as the main version, but keeps the 1.3
@@ -257,7 +313,8 @@ hand and tested on their own. The same fictional practice is shown below.
 - Ministry of Health National Digital Health Guidelines and Standards (NDHGS 2.0)
   for the audit log
 - Personal Data Protection Act No. 9 of 2022 (as amended in 2025): privacy
-  notice, patient data export and erasure on request
+  notice, a register of requests about data, a copy the patient can read, data
+  export and erasure on request
 - NICE, IWGDF and RCP guidance for the clinical scores and checks, with the
   risks of each one recorded in a clinical hazard log
 

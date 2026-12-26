@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="555" viewBox="0 0 1000 555" font-family="Noto Sans, Segoe UI, Arial, sans-serif">
+<title>When somebody asks about their data</title>
+<rect width="1000" height="555" fill="#f4f6f8"/>
+<text x="30" y="42" font-size="22" fill="#1b3559" font-weight="700">When somebody asks about their data</text>
+<text x="30" y="64" font-size="13" fill="#6b7280">Personal Data Protection Act, No. 9 of 2022, as amended in 2025. Settings &gt; Staff Accounts &gt; Data Requests keeps the days.</text>
+<rect x="30" y="92" width="214" height="157" rx="10" fill="#e8f0f9" stroke="#245c9e" stroke-width="2"/>
+<text x="45" y="122" font-size="15" fill="#245c9e" font-weight="700">They ask</text>
+<circle cx="48.5" cy="139.8" r="2" fill="#245c9e"/>
+<text x="57" y="144" font-size="12.5" fill="#374151">To see their data</text>
+<circle cx="48.5" cy="158.8" r="2" fill="#245c9e"/>
+<text x="57" y="163" font-size="12.5" fill="#374151">To correct or erase it</text>
+<circle cx="48.5" cy="177.8" r="2" fill="#245c9e"/>
+<text x="57" y="182" font-size="12.5" fill="#374151">To take a consent back</text>
+<text x="45" y="201" font-size="12.5" fill="#374151">Write it down the same day</text>
+<rect x="272" y="92" width="214" height="157" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="287" y="122" font-size="15" fill="#111827" font-weight="700">Is it them?</text>
+<text x="287" y="144" font-size="12.5" fill="#374151">See the NIC, or call the number</text>
+<text x="287" y="161" font-size="12.5" fill="#374151">on the record. For a child: a</text>
+<text x="287" y="178" font-size="12.5" fill="#374151">parent or guardian.</text>
+<polygon points="271.0,170.5 261.9,166.4 261.9,174.6" fill="#245c9e"/>
+<polyline points="245.0,170.5 263.0,170.5" fill="none" stroke="#245c9e" stroke-width="2"/>
+<rect x="514" y="92" width="214" height="157" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="529" y="122" font-size="15" fill="#111827" font-weight="700">Do it</text>
+<circle cx="532.5" cy="139.8" r="2" fill="#245c9e"/>
+<text x="541" y="144" font-size="12.5" fill="#374151">A page to read, with the</text>
+<text x="541" y="161" font-size="12.5" fill="#374151">photos</text>
+<circle cx="532.5" cy="175.8" r="2" fill="#245c9e"/>
+<text x="541" y="180" font-size="12.5" fill="#374151">Correct the record: the old</text>
+<text x="541" y="197" font-size="12.5" fill="#374151">words are kept</text>
+<circle cx="532.5" cy="211.8" r="2" fill="#245c9e"/>
+<text x="541" y="216" font-size="12.5" fill="#374151">Erase, unless the law wants it</text>
+<text x="541" y="233" font-size="12.5" fill="#374151">kept</text>
+<polygon points="513.0,170.5 503.9,166.4 503.9,174.6" fill="#245c9e"/>
+<polyline points="487.0,170.5 505.0,170.5" fill="none" stroke="#245c9e" stroke-width="2"/>
+<rect x="756" y="92" width="214" height="157" rx="10" fill="#f0fdf4" stroke="#047857" stroke-width="2"/>
+<text x="771" y="122" font-size="15" fill="#047857" font-weight="700">Answer in writing</text>
+<circle cx="774.5" cy="139.8" r="2" fill="#047857"/>
+<text x="783" y="144" font-size="12.5" fill="#374151">What was done, free of</text>
+<text x="783" y="161" font-size="12.5" fill="#374151">charge</text>
+<circle cx="774.5" cy="175.8" r="2" fill="#047857"/>
+<text x="783" y="180" font-size="12.5" fill="#374151">Or why not, and that they</text>
+<text x="783" y="197" font-size="12.5" fill="#374151">can appeal to the Data</text>
+<text x="783" y="214" font-size="12.5" fill="#374151">Protection Authority</text>
+<polygon points="755.0,170.5 745.9,166.4 745.9,174.6" fill="#245c9e"/>
+<polyline points="729.0,170.5 747.0,170.5" fill="none" stroke="#245c9e" stroke-width="2"/>
+<line x1="60" y1="361" x2="940" y2="361" stroke="#245c9e" stroke-width="3"/>
+<rect x="540" y="277" width="160" height="46" rx="10" fill="#fffbeb" stroke="#d9a441" stroke-width="1.5"/>
+<text x="555" y="305" font-size="13" fill="#92400e" font-weight="700">Put off, once</text>
+<polygon points="538.0,301.0 528.9,296.9 528.9,305.1" fill="#d9a441"/>
+<polyline points="350.0,351.0 394.0,301.0 530.0,301.0" fill="none" stroke="#d9a441" stroke-width="2"/>
+<polygon points="886.0,351.0 884.0,341.2 877.4,346.0" fill="#d9a441"/>
+<polyline points="702.0,301.0 850.0,301.0 881.3,344.5" fill="none" stroke="#d9a441" stroke-width="2"/>
+<circle cx="60" cy="361" r="8" fill="#ffffff" stroke="#245c9e" stroke-width="3"/>
+<text x="52" y="393" font-size="14" fill="#111827" font-weight="700">The day it comes</text>
+<text x="52" y="412" font-size="12.5" fill="#374151">Write down who, what and how you</text>
+<text x="52" y="429.5" font-size="12.5" fill="#374151">know them</text>
+<circle cx="344" cy="361" r="8" fill="#ffffff" stroke="#245c9e" stroke-width="3"/>
+<text x="336" y="393" font-size="14" fill="#111827" font-weight="700">One month</text>
+<text x="336" y="412" font-size="12.5" fill="#374151">The answer - or a letter that more time</text>
+<text x="336" y="429.5" font-size="12.5" fill="#374151">is needed, and why</text>
+<circle cx="892" cy="361" r="8" fill="#ffffff" stroke="#245c9e" stroke-width="3"/>
+<text x="820" y="393" font-size="14" fill="#111827" font-weight="700">Three months</text>
+<text x="820" y="412" font-size="12.5" fill="#374151">The very last day</text>
+<rect x="30" y="465" width="940" height="62" rx="10" fill="#ffffff" stroke="#c7d2e0" stroke-width="1"/>
+<text x="45" y="493" font-size="13" fill="#111827" font-weight="700">Needs attention</text>
+<text x="45" y="515" font-size="12.5" fill="#374151">Shows a request in its last week, and every day once it is late.</text>
+</svg>
