@@ -12,8 +12,8 @@ working clinics. I can give reviewers read access on request.
 All patient data in the screenshots is fictional: "Demo Medical Centre" and its
 patients are made up for these pictures.
 
-Current version: 2.0 (December 2026). MYHEALTH CLINIC runs its own 1.3
-branch (1.3.23) with the older layout.
+Current version: 2.0.1 (December 2026). MYHEALTH CLINIC has its own 1.3
+branch (1.3.24) with the older layout.
 
 ## Who uses it and how
 
@@ -174,6 +174,10 @@ More diagrams: [what is checked when prescribing](diagrams/prescribing-checks.sv
 |---|---|
 | ![Find](screenshots/05-visit-choices.png) | ![Appointment history](screenshots/26-appointment-history.png) |
 
+| The same patient twice on one day, or a time that is taken: the form says so first |
+|---|
+| ![Booked twice](screenshots/50-booked-twice.png) |
+
 ### A visit
 
 | SOAP note | Prescribing checks |
@@ -284,7 +288,7 @@ More diagrams: [what is checked when prescribing](diagrams/prescribing-checks.sv
 
 ![How GP Desktop fits together](diagrams/how-gp-desktop-fits.svg)
 
-### The MYHEALTH CLINIC build (1.3.23)
+### The MYHEALTH CLINIC build (1.3.24)
 
 MYHEALTH CLINIC uses its own branch of GP Desktop. It has the same records,
 prescribing, dispensary and billing as the main version, but keeps the 1.3
