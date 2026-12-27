@@ -12,7 +12,7 @@ working clinics. I can give reviewers read access on request.
 All patient data in the screenshots is fictional: "Demo Medical Centre" and its
 patients are made up for these pictures.
 
-Current version: 2.0.1 (December 2026). MYHEALTH CLINIC has its own 1.3
+Current version: 2.0.2 (December 2026). MYHEALTH CLINIC has its own 1.3
 branch (1.3.24) with the older layout.
 
 ## Who uses it and how
