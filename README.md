@@ -12,8 +12,8 @@ working clinics. I can give reviewers read access on request.
 All patient data in the screenshots is fictional: "Demo Medical Centre" and its
 patients are made up for these pictures.
 
-Current version: 2.0.2 (December 2026). MYHEALTH CLINIC has its own 1.3
-branch (1.3.24) with the older layout.
+Current version: 2.1.1 (December 2026). MYHEALTH CLINIC has a version of its
+own (1.4) with the older layout.
 
 ## Who uses it and how
 
@@ -36,17 +36,19 @@ optional SMS gateway for messages to patients.
   several PCs (encrypted connections, live updates with LISTEN/NOTIFY, and
   protection against two computers overwriting each other's changes)
 - Three.js inside Qt WebEngine for the 3D foot used in the foot examination
-  (bones, muscles and vessels from BodyParts3D, © DBCLS, CC BY 4.0) and for the
-  3D body diagrams (from the Blender Studio Human Base Meshes, CC0)
+  (bones, muscles and vessels from BodyParts3D, © DBCLS, CC BY 4.0), the 3D body
+  diagrams (from the Blender Studio Human Base Meshes, CC0) and the teeth
 - A diabetic foot ulcer image classifier (EfficientNet-B0, trained in PyTorch,
   run in the app with ONNX Runtime)
-- AES-256-GCM (Python `cryptography`) for password-locked backups
+- AES-256-GCM (Python `cryptography`) for password-locked backups, Ed25519 for
+  licences that work offline, and X25519 for a doctor's request for help with a
+  forgotten password
 - HL7 FHIR R4 export of a patient's record, with LOINC codes for vital signs
 - PyInstaller and Inno Setup for the Windows installer
-- pytest: about 1,260 tests, run on the single-PC setup and again against
+- pytest: about 1,450 tests, run on the single-PC setup and again against
   PostgreSQL
 
-The code base is about 64,000 lines of Python, not counting tests.
+The code base is about 69,000 lines of Python, not counting tests.
 
 ## Main features
 
@@ -62,8 +64,9 @@ The code base is about 64,000 lines of Python, not counting tests.
 - Find anyone from any page with Ctrl+K: a name, phone number, NIC or PHN
 - Appointments with each patient's appointment history, closed days (Poya,
   holidays) and a warning when somebody is booked twice on a day or a time is
-  taken; a token queue with the urgent ones first, and a waiting-room display
-  for a second screen
+  taken; a token queue with the urgent ones first, and a waiting-room screen
+  that shows who is in now and who is next, by first name and initial or by
+  number only
 - Reminders the doctor sets during a visit, such as "bring the FBC report in
   3 days", with a list of who came and who did not
 - Medicine monitoring: the blood tests a patient's medicines need (kidney function
@@ -80,9 +83,15 @@ The code base is about 64,000 lines of Python, not counting tests.
 - SOAP notes with vitals, grouped investigations, known-condition ticks, note
   templates, and allergies, medical history and outside medicines at the top
 - Findings marked on 17 pictures of the body in 3D (chest, abdomen, eyes, ears,
-  throat, teeth, lymph nodes, joints, bones, hands and more), a pain assessment
-  with the warning signs to ask about, and joint movement against the usual
-  values by age and sex; saved, printed and compared with the last visit
+  throat, teeth, lymph nodes, joints, bones, hands and more), with the arms
+  raised so that nothing is hidden, a pain assessment with the warning signs to
+  ask about, and joint movement against the usual values by age and sex; saved,
+  printed and compared with the last visit
+- All the teeth in 3D and on a chart by their FDI numbers, milk teeth too: open
+  one tooth large, mark the side that is decayed, broken or filled, and it shows
+  on the whole mouth and in the referral to the dentist
+- Every reading and laboratory test over time: one line for each test, the usual
+  range beside it, and a curve of the one you click
 - Results to look at: a result waits until the doctor says what was done about
   it; a blood count is typed value by value, each against its own range
 - Letters filled in from the record, consents and refusals signed on the screen,
@@ -97,20 +106,27 @@ The code base is about 64,000 lines of Python, not counting tests.
   next, following NICE intervals, the last HbA1c and blood pressure against
   NICE targets, and a list of patients who are due
 - Trend charts of blood pressure, HbA1c, fasting sugar, weight and eGFR with
-  their target lines
+  their target lines, and the whole history printed in the parts one chooses
 - Vaccination records with batch number, site and the next dose due
 
-**Diabetic foot care**
+**Diabetic foot and wounds**
+- A page of its own that opens with every open wound of the clinic: how large,
+  whether it gets smaller, and who is late for a dressing
 - Foot examination on a 3D foot: 10 g monofilament sites, pulses, ABI and toe
   pressures, deformity, skin and nails, and IWGDF risk grade
 - Ulcers recorded on the foot with Wagner and University of Texas grades,
   SINBAD and WIfI, size, tissue painted on the 3D model and measured, and
   IWGDF/IDSA infection grade with what is infected where
-- Wound care in the clinic when a patient declines hospital, dressing visits
-  that take dressings from stock onto the bill, a healing chart, and optional
-  photo analysis by the ulcer classifier (decision support only)
-- Wound sites chosen on a front and back body map, in the patient's own left
-  and right
+- Wound care in the clinic when a patient declines hospital, one window for a
+  wound visit (photo, size, dressings from stock onto the bill, when to come
+  again), a healing chart, and optional photo analysis by the ulcer classifier
+  (decision support only)
+- The doctor's own word stands beside the classifier's and is what counts;
+  GP Desktop shows how often the classifier was right. It never changes by itself:
+  photos of patients who agreed can be saved without names to train a better
+  version, which is tested first on people it hasn't seen
+- Wound sites chosen on a real body to turn (man, woman or child) with 103 named
+  places, in the patient's own left and right
 
 **Prescribing and dispensary**
 - Prescriptions with allergy checks by drug class and Sri Lankan brand names
@@ -138,13 +154,19 @@ The code base is about 64,000 lines of Python, not counting tests.
   Cashier)
 - A security page for the doctor: sign-ins, wrong passwords, records opened,
   prints, exports and deletions per login, with what looks unusual first
+- A doctor who forgets the password gets back in with a recovery code kept on
+  paper, or with an answer from support: the request made at the clinic's own
+  computer can only be read by the supplier's tool, and is answered after a call
+  back
 - An audit log of who viewed or changed a record and what it said before,
-  screen lock, automatic backups and selective restore
+  screen lock, automatic backups locked with a password, and selective restore
 - SMS reminders through local gateways and ready-made WhatsApp messages
 - Look and feel per computer: 25 bundled fonts (with Sinhala and Tamil),
   sizes, colours, contrast, date format, a narrow menu and a dark mode
 - Lists you can arrange: drag columns wider or into another order, hide or
   reset them, remembered on each computer
+- A user guide of more than 90 pages with numbered pictures, contents, index and
+  bookmarks, made by a script from the same screenshots as this page
 
 ## How it works
 
@@ -208,7 +230,13 @@ More diagrams: [what is checked when prescribing](diagrams/prescribing-checks.sv
 |---|---|
 | ![Letter](screenshots/45-letter.png) | ![Consent](screenshots/46-consent.png) |
 
-### Diabetic foot examination
+| Teeth: all of them in 3D | One tooth, large, with its sides |
+|---|---|
+| ![Teeth](screenshots/51-teeth.png) | ![One tooth](screenshots/52-one-tooth.png) |
+
+### Diabetic foot and wounds
+
+![Every open wound, and who is late](screenshots/53-open-wounds.png)
 
 | Foot examination with an ulcer | Bones, muscles and blood vessels |
 |---|---|
@@ -278,20 +306,28 @@ More diagrams: [what is checked when prescribing](diagrams/prescribing-checks.sv
 |---|---|
 | ![Dose check](screenshots/38-dose-check.png) | ![Allergy groups](screenshots/37-allergy-groups.png) |
 
-### Trends and the body map
+### Results over time, and the body map for wounds
 
-| Trends | Body map |
+| Every test over time | Body map |
 |---|---|
-| ![Trends](screenshots/35-trends.png) | ![Body map](screenshots/36-body-map.png) |
+| ![Every test over time](screenshots/54-results-over-time.png) | ![Body map](screenshots/36-body-map.png) |
+
+![Trends](screenshots/35-trends.png)
+
+### If the doctor forgets the password
+
+| The recovery code, shown once and kept on paper | Forgot your password? |
+|---|---|
+| ![Recovery code](screenshots/55-recovery-code.png) | ![Forgot your password?](screenshots/56-forgot-password.png) |
 
 ### How it fits together
 
 ![How GP Desktop fits together](diagrams/how-gp-desktop-fits.svg)
 
-### The MYHEALTH CLINIC build (1.3.24)
+### The MYHEALTH CLINIC build (1.4)
 
 MYHEALTH CLINIC uses its own branch of GP Desktop. It has the same records,
-prescribing, dispensary and billing as the main version, but keeps the 1.3
+prescribing, dispensary and billing as the main version, but keeps the older
 layout with the dark sidebar. New fixes are brought across to this branch by
 hand and tested on their own. The same fictional practice is shown below.
 
